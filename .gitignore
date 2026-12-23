@@ -1,105 +1,47 @@
-# ==============================================================================
-# Git Ignore Configuration for Legal Aid Provider
-# ==============================================================================
+# Secrets and local configuration
+**/.env
+**/.env.*
+!**/.env.example
 
-# Environment files & Secrets
-.env
-.env.*
-!.env.example
-*.env
-backend/.env
-backend/.env.*
-!backend/.env.example
-
-# Large Executables, Installers & Binaries (>100MB blocked by GitHub)
-*.exe
-OllamaSetup.exe
-*.msi
-*.dmg
-*.pkg
-*.dll
-*.so
-*.dylib
-
-# Local Databases (SQLite, dumps)
-*.db
-*.sqlite
-*.sqlite3
-legalaid.db
-backend/legalaid.db
-*.sql
-
-# Python Bytecode & Cache
-__pycache__/
+# Python / runtime artifacts
+**/venv/
+**/.venv/
 **/__pycache__/
 *.py[cod]
-*$py.class
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
+*.log
+*.tmp
+*.bak
 
-# Virtual Environments
-venv/
-**/venv/
-.venv/
-**/.venv/
-env/
-**/env/
-ENV/
-env.bak/
-venv.bak/
-
-# IDEs & Code Editors
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.swp
-*.swo
-*~
 
-# Operating System Files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
+# Local databases
+backend/*.db
+backend/*.db-journal
+backend/*.db-shm
+backend/*.db-wal
+backend/*.sqlite
+backend/*.sqlite3
 
-# Logs & Debugging
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Generated RAG indexes and metadata
+backend/rag/index/*.npy
+backend/rag/index/*.index
+backend/rag/index/*.sqlite
+backend/rag/index/*_metadata.json
+backend/rag/index/official_pdf_index_progress/
 
-# Node / Frontend temporary files (if applicable)
-node_modules/
-.npm/
-
-# Temporary and Scratch Directories
-tmp/
-temp/
-scratch/
+# Large legal datasets, extracted caches, and source PDFs/archives
+Data/.official_pdf_chunks/
+Data/acts_Preprepared/
+Data/official_pdf_legal_chunks.jsonl
+Data/official_pdf_ingestion_manifest.json
+Data/legal_rag_corpus.jsonl
+Data/legal_data_pipeline/unified_legal_dataset.jsonl
+Data/source_archives/
+Data/official_central_acts_pdfs/
+Data/official_rules_pdfs/
+Data/official_regulations_pdfs/
+Data/official_constitution_pdfs/*.pdf

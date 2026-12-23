@@ -10,10 +10,11 @@ from backend.rag.embedding_service import generate_embeddings
 
 DATASET_PATH = os.path.join(
     "Data",
-    "unified_legal_dataset_Cleaned.jsonl"
+    "All_Acts_dataset.jsonl"
 )
 
 OUTPUT_DIR = os.path.join(
+    "backend",
     "rag",
     "index"
 )
@@ -51,7 +52,6 @@ def load_dataset():
                 continue
 
             record = json.loads(line)
-
             records.append(record)
 
     return records

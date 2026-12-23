@@ -1,0 +1,19 @@
+{
+  "title": "The Constitution of India",
+  "filename": "Constitution_of_India_as_on_2026-05-01.pdf",
+  "edition": "As on 1 May 2026 (diglot edition; English and Hindi)",
+  "as_of_date": "2026-05-01",
+  "pages": 402,
+  "bytes": 3950192,
+  "sha256": "1e9f758c9f3b42415682e530281a2508f0d8d537211c6df9ad6af3e25ba27f69",
+  "local_copy_origin": "Provided from the project owner’s Desktop project folder",
+  "official_publisher": "Government of India, Ministry of Law and Justice, Legislative Department",
+  "official_source_url": "https://www.legislative.gov.in/documents",
+  "integrity_status": "not_verified",
+  "integrity_detail": "This is an official publication link and a retained local reference edition. The existing indexed Constitution chunks have not been reconciled to this PDF. Its local SHA-256 identifies the supplied copy only and is not a publisher checksum.",
+  "existing_indexed_records": 771,
+  "existing_indexed_record_source": "Data/legal_data_pipeline/unified_legal_dataset.jsonl (also present in Data/legal_rag_corpus.jsonl and the FAISS/FTS5 indexes)",
+  "existing_records_replaced_or_reembedded": false,
+  "legal_text_review": "not_independently_reviewed",
+  "indexed_text_reconciled_to_local_pdf": false
+}

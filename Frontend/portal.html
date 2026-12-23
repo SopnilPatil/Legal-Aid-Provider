@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privately organize your dispute and prepare for a conversation with legal aid." />
+  <title>My disputes — Legal Aid Provider</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .portal-wrap{max-width:1160px;margin:0 auto;padding:clamp(40px,5vw,64px) clamp(18px,4vw,32px) 90px}
+    .portal-heading{margin-bottom:32px}
+    .portal-heading h1{font:700 clamp(34px,5vw,50px)/1.14 var(--font-head);margin:8px 0 12px;color:var(--text)}
+    .portal-heading p{color:var(--text2);font-size:17.5px;max-width:680px;line-height:1.65}
+    .portal-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.85fr);gap:28px;align-items:start}
+    .portal-panel{background:var(--grad-card);border:1px solid var(--border2);border-radius:var(--radius-lg);padding:clamp(22px,3vw,32px);box-shadow:var(--shadow)}
+    .portal-panel h2{font:600 25px var(--font-head);color:var(--text);margin-bottom:8px}
+    .portal-panel>p{font-size:15px;color:var(--muted);margin-bottom:22px;line-height:1.6}
+    .portal-form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .portal-field{display:flex;flex-direction:column;gap:7px}
+    .portal-field.full{grid-column:1/-1}
+    .portal-field label{font-size:14px;font-weight:600;color:var(--text2)}
+    .portal-field input,.portal-field select,.portal-field textarea{width:100%;min-height:48px;border:1.5px solid var(--border2);border-radius:12px;background:var(--bg2);padding:12px 15px;color:var(--text);font:15.5px var(--font-body);outline:none;transition:border-color .16s ease,box-shadow .16s ease}
+    .portal-field input:focus,.portal-field select:focus,.portal-field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+    .portal-field textarea{min-height:140px;resize:vertical;line-height:1.6}
+    .portal-field small{font-size:13px;color:var(--muted)}
+    .portal-form .btn{grid-column:1/-1;justify-self:start}
+    .portal-notice{display:none;margin-top:16px;padding:13px 16px;border-radius:12px;background:var(--emerald-soft);border:1px solid var(--emerald);color:var(--text);font-size:15px}
+    .portal-notice.show{display:block}
+    .case-list{display:grid;gap:16px}
+    .case-card{border:1px solid var(--border2);border-radius:14px;padding:20px;background:var(--bg2);display:flex;flex-direction:column;gap:10px}
+    .case-card h3{font:600 19px var(--font-head);color:var(--text)}
+    .case-meta{display:flex;flex-wrap:wrap;gap:8px}
+    .case-tag{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--secondary-soft);color:var(--secondary);border:1px solid var(--border-secondary)}
+    .case-description{white-space:pre-wrap;color:var(--text2);font-size:15px;line-height:1.65}
+    .case-date{font-size:13px;color:var(--muted)}
+    .case-card .btn{align-self:flex-start;margin-top:4px;min-height:42px;padding:9px 18px;font-size:14.5px}
+    .empty-state{padding:28px 16px;border:1.5px dashed var(--border2);border-radius:14px;text-align:center;color:var(--muted);font-size:15px;line-height:1.6}
+    .portal-note{margin-top:22px;border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:14px 16px;background:var(--accent-soft);font-size:14.5px;color:var(--text2);line-height:1.65}
+    .portal-note strong{color:var(--accent)}
+    @media(max-width:900px){.portal-grid{grid-template-columns:1fr}}
+    @media(max-width:600px){.portal-form{grid-template-columns:1fr}.portal-field.full,.portal-form .btn{grid-column:auto}.portal-form .btn{width:100%;justify-self:stretch}}
+  </style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-brand"><div class="nav-logo" aria-hidden="true">§</div><span class="nav-brand-text">Legal Aid Provider</span></a>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="chat.html" class="nav-link">Chat</a>
+    <a href="portal.html" class="nav-link active">My disputes</a>
+    <a href="about.html" class="nav-link">About</a>
+    <button class="theme-toggle" type="button" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme">🌓</button>
+  </div>
+  <button class="hamburger" id="hamburger" type="button" onclick="toggleMenu()" aria-label="Open navigation"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="chat.html" class="nav-link">Chat</a>
+  <a href="portal.html" class="nav-link active">My disputes</a>
+  <a href="about.html" class="nav-link">About</a>
+  <button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Toggle theme">🌓 Theme</button>
+</div>
+
+<main class="portal-wrap">
+  <header class="portal-heading">
+    <p class="section-label">Your private workspace</p>
+    <h1>Make a plan for your dispute.</h1>
+    <p>Save the key facts in one place and use the legal information chat to prepare questions and possible next steps.</p>
+  </header>
+  <div class="portal-grid">
+    <section class="portal-panel" aria-labelledby="intake-title">
+      <h2 id="intake-title">Start a case record</h2>
+      <p>Share only what is needed to organize your issue. Your record is tied to your account.</p>
+      <form id="dispute-form" class="portal-form">
+        <div class="portal-field full"><label for="title">Short case title *</label><input id="title" name="title" maxlength="160" placeholder="e.g. Refund not received for a cancelled order" required minlength="3" /></div>
+        <div class="portal-field"><label for="area">Dispute area *</label><select id="area" name="area" required><option value="">Choose an area</option><option value="consumer">Consumer</option><option value="contract">Contract / personal debt</option><option value="property">Property &amp; rent</option><option value="employment">Employment</option><option value="family">Family</option><option value="criminal">Police / criminal</option><option value="rti">RTI / government</option><option value="other">Other</option></select></div>
+        <div class="portal-field"><label for="state">State or Union Territory *</label><input id="state" name="state" maxlength="80" placeholder="e.g. Maharashtra" required minlength="2" /></div>
+        <div class="portal-field"><label for="district">District (optional)</label><input id="district" name="district" maxlength="100" placeholder="District" /></div>
+        <div class="portal-field"><label for="amount">Amount involved (optional)</label><input id="amount" name="amount" maxlength="40" placeholder="e.g. ₹12,500" /></div>
+        <div class="portal-field full"><label for="other_party">Other party (optional)</label><input id="other_party" name="other_party" maxlength="160" placeholder="Person, business, employer, or authority" /></div>
+        <div class="portal-field full"><label for="description">What happened? *</label><textarea id="description" name="description" required minlength="20" maxlength="10000" placeholder="Briefly describe what happened, when it happened, and what you have already tried. Avoid passwords, identity numbers, or highly sensitive details."></textarea><small>At least 20 characters. You can add documents later when speaking with a qualified provider.</small></div>
+        <button class="btn btn-primary" id="submit-case" type="submit">Save case record</button>
+      </form>
+      <div id="form-notice" class="portal-notice" role="status" aria-live="polite"></div>
+      <div class="portal-note"><strong>Urgent danger or immediate police/medical help?</strong> Contact local emergency services now. This portal is not monitored for emergencies and does not provide legal representation.</div>
+    </section>
+    <section class="portal-panel" aria-labelledby="cases-title">
+      <h2 id="cases-title">Your case records</h2>
+      <p>Only your signed-in account can retrieve these records. Status shows “Saved”; no legal-aid provider is currently connected to review cases.</p>
+      <div id="case-list" class="case-list"><div class="empty-state">Loading your cases…</div></div>
+    </section>
+  </div>
+</main>
+<footer><p>For legal information and case organization only. Not a substitute for a qualified advocate. <a href="privacy.html">Privacy &amp; data handling</a></p></footer>
+<script src="auth.js"></script>
+<script>
+  function toggleTheme(){const h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'':'light';localStorage.setItem('theme',h.dataset.theme)}
+  const saved=localStorage.getItem('theme');if(saved)document.documentElement.dataset.theme=saved;
+  function toggleMenu(){document.getElementById('hamburger').classList.toggle('open');document.getElementById('mobile-menu').classList.toggle('open')}
+  const token=getToken();if(!isLoggedIn()){const next=encodeURIComponent('portal.html');window.location.href=`login.html?next=${next}`}
+  const list=document.getElementById('case-list'), form=document.getElementById('dispute-form'), notice=document.getElementById('form-notice'), submit=document.getElementById('submit-case');
+  const labels={consumer:'Consumer',contract:'Contract / debt',property:'Property & rent',employment:'Employment',family:'Family',criminal:'Police / criminal',rti:'RTI / government',other:'Other'};
+  function safe(value){return String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+  function showNotice(message){notice.textContent=message;notice.classList.add('show')}
+  async function request(path,options={}){const response=await fetch(`${API}${path}`,{...options,headers:{'Authorization':`Bearer ${getToken()}`,'Content-Type':'application/json',...(options.headers||{})}});if(response.status===401){logout();throw new Error('Your session expired. Please sign in again.')}const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.detail||'Unable to complete this request.');return data}
+  async function loadCases() {
+    try {
+      const cases = await request('/disputes');
+      if (!cases.length) {
+        list.innerHTML = '<div class="empty-state">No case records yet. Use the form to capture your first issue.</div>';
+        return;
+      }
+      list.innerHTML = cases.map(c => `
+        <article class="case-card">
+          <h3>${safe(c.title)}</h3>
+          <div class="case-meta">
+            <span class="case-tag">${safe(labels[c.area] || 'Other')}</span>
+            <span class="case-tag">${safe(c.status)}</span>
+            <span class="case-tag">${safe([c.district, c.state].filter(Boolean).join(', '))}</span>
+          </div>
+          ${c.other_party ? `<p class="case-description"><strong>Other party:</strong> ${safe(c.other_party)}</p>` : ''}
+          ${c.amount ? `<p class="case-description"><strong>Amount:</strong> ${safe(c.amount)}</p>` : ''}
+          <p class="case-description">${safe(c.description)}</p>
+          <p class="case-date">Saved ${c.created_at ? new Date(c.created_at).toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric'}) : 'recently'}</p>
+          <button type="button" class="btn btn-danger" data-delete-case="${Number(c.id)}">Delete case record</button>
+        </article>
+      `).join('');
+    } catch (error) {
+      list.innerHTML = `<div class="empty-state">${safe(error.message)}<br><button type="button" class="btn btn-outline" onclick="loadCases()" style="margin-top:14px">Try again</button></div>`;
+    }
+  }
+
+  list.addEventListener('click', async event => {
+    const button = event.target.closest('[data-delete-case]');
+    if (!button) return;
+    const id = Number(button.dataset.deleteCase);
+    if (!Number.isSafeInteger(id) || id < 1) return;
+    if (!confirm('Permanently delete this case record?')) return;
+    button.disabled = true;
+    try {
+      await request(`/disputes/${id}`, {method:'DELETE'});
+      await loadCases();
+    } catch (error) {
+      button.disabled = false;
+      showNotice(error.message);
+    }
+  });
+  form.addEventListener('submit',async event=>{event.preventDefault();submit.disabled=true;submit.textContent='Saving…';notice.classList.remove('show');const data=Object.fromEntries(new FormData(form).entries());try{await request('/disputes',{method:'POST',body:JSON.stringify(data)});form.reset();showNotice('Your case record has been saved to your account.');await loadCases()}catch(error){showNotice(error.message)}finally{submit.disabled=false;submit.textContent='Save case record'}});
+  if(isLoggedIn())loadCases();
+</script>
+</body>
+</html>

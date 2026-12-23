@@ -2,39 +2,82 @@ let currentConversationId = null;
 
 if (!isLoggedIn()) window.location.href = 'login.html';
 
-document.getElementById('sidebar-user-name').textContent = getUserName();
+// Populate sidebar account panel
+(function() {
+  const nameEl  = document.getElementById('sidebar-user-name');
+  const emailEl = document.getElementById('sidebar-user-email');
+  const avatarEl= document.getElementById('sidebar-avatar');
+  const n = (typeof getUserName  === 'function') ? getUserName()  : (localStorage.getItem('user_name')  || '');
+  const e = (typeof getUserEmail === 'function') ? getUserEmail() : (localStorage.getItem('user_email') || '');
+  if (nameEl)   nameEl.textContent  = n;
+  if (emailEl)  emailEl.textContent = e;
+  if (avatarEl) avatarEl.textContent = n ? n.charAt(0).toUpperCase() : '?';
+})();
 
 function toggleSidebar() {
+  if (window.innerWidth > 900) return;
   const sidebar = document.getElementById('sidebar');
   const overlay = document.getElementById('sidebar-overlay');
+  if (!sidebar) return;
   const isOpen  = sidebar.style.left === '0px';
-  sidebar.style.left    = isOpen ? '-290px' : '0px';
-  overlay.style.display = isOpen ? 'none' : 'block';
+  sidebar.style.left    = isOpen ? '-320px' : '0px';
+  if (overlay) overlay.style.display = isOpen ? 'none' : 'block';
   if (!isOpen) loadHistoryList();
 }
 
 async function loadHistoryList() {
   const list = document.getElementById('history-list');
-  list.innerHTML = '<p style="font-size:12px;color:var(--muted);padding:12px;">Loading...</p>';
+  list.replaceChildren(makeHistoryMessage('Loading...'));
   try {
     const conversations = await loadConversations();
     if (conversations.length === 0) {
-      list.innerHTML = '<p style="font-size:12px;color:var(--muted);padding:12px;">No saved conversations yet.</p>';
+      list.replaceChildren(makeHistoryMessage('No saved conversations yet.'));
       return;
     }
-    list.innerHTML = conversations.map(c => `
-      <div class="history-item" onclick="openConversation(${c.id})">
-        <div class="history-item-title">${c.title}</div>
-        <div class="history-item-meta">
-          <span>${c.topic ? '● ' + c.topic : 'General'}</span>
-          <span>${formatDate(c.updated_at)}</span>
-        </div>
-        <button class="history-item-delete" onclick="event.stopPropagation();confirmDelete(${c.id})">✕</button>
-      </div>
-    `).join('');
+    const items = conversations.map(c => {
+      const item = document.createElement('div');
+      item.className = 'history-item';
+      item.addEventListener('click', () => openConversation(c.id));
+
+      const title = document.createElement('div');
+      title.className = 'history-item-title';
+      title.textContent = c.title || 'Untitled conversation';
+      item.appendChild(title);
+
+      const meta = document.createElement('div');
+      meta.className = 'history-item-meta';
+      const topic = document.createElement('span');
+      topic.textContent = c.topic ? `● ${c.topic}` : 'General';
+      const date = document.createElement('span');
+      date.textContent = formatDate(c.updated_at);
+      meta.append(topic, date);
+      item.appendChild(meta);
+
+      const remove = document.createElement('button');
+      remove.className = 'history-item-delete';
+      remove.type = 'button';
+      remove.textContent = '✕';
+      remove.setAttribute('aria-label', 'Delete conversation');
+      remove.addEventListener('click', event => {
+        event.stopPropagation();
+        confirmDelete(c.id);
+      });
+      item.appendChild(remove);
+      return item;
+    });
+    list.replaceChildren(...items);
   } catch(e) {
-    list.innerHTML = '<p style="font-size:12px;color:#f87171;padding:12px;">Failed to load history.</p>';
+    const error = makeHistoryMessage('Failed to load history.');
+    error.style.color = '#f87171';
+    list.replaceChildren(error);
   }
+}
+
+function makeHistoryMessage(message) {
+  const paragraph = document.createElement('p');
+  paragraph.style.cssText = 'font-size:12px;color:var(--muted);padding:12px;';
+  paragraph.textContent = message;
+  return paragraph;
 }
 
 async function openConversation(id) {

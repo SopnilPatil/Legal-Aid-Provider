@@ -1,0 +1,189 @@
+{
+  "audit_version": "pdf-source-audit-v0.1",
+  "audited_at": "2026-11-03T02:45:33.916873+00:00",
+  "read_only": true,
+  "extraction_manifest": "Data/official_pdf_ingestion_manifest.json",
+  "extraction_manifest_present": true,
+  "extraction_manifest_pdf_count": 5163,
+  "extraction_manifest_chunk_count": 168268,
+  "collections": {
+    "central_acts": {
+      "pdf_files_on_disk": 848,
+      "extraction_status_counts_for_present_files": {
+        "extracted": 848
+      },
+      "missing_from_extraction_manifest": [],
+      "changed_since_extraction": [],
+      "no_extractable_text": [],
+      "extraction_errors": [],
+      "download_manifests": [
+        {
+          "manifest": "Data/official_central_acts_pdfs/download_manifest.json",
+          "catalogue_count": 848,
+          "completed_count": 848,
+          "result_count": 848,
+          "finished_at": "2026-11-02T19:16:03.667857+00:00",
+          "status_counts": {
+            "already_downloaded_md5_mismatch": 4,
+            "downloaded_md5_mismatch": 844
+          },
+          "files_matched": 848,
+          "manifest_files_not_found": [],
+          "catalogue_md5": {
+            "available": 848,
+            "matched": 0,
+            "mismatched": 848,
+            "mismatch_file_sample": [
+              "Extending certain Acts to Straits Settlement , 1852.pdf",
+              "Madras Board of Revenue,1849.pdf",
+              "The Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016.pdf",
+              "The Academy of Scientific and Innovative Research Act, 2011.pdf",
+              "The Acquired Territories (Merger) Act, 1960.pdf",
+              "The Acquisition of Certain Area at Ayodhya Act, 1993.pdf",
+              "The Actuaries Act, 2006.pdf",
+              "The Administrative Tribunals Act, 1985.pdf",
+              "The Administrators-General Act, 1963.pdf",
+              "The Admiralty (Jurisdiction and Settlement of Maritime Claims) Act, 2017.pdf"
+            ]
+          },
+          "captured_sha256": {
+            "available": 4,
+            "matched": 4,
+            "mismatched": 0,
+            "mismatch_file_sample": []
+          }
+        }
+      ],
+      "download_manifest_present": true
+    },
+    "rules": {
+      "pdf_files_on_disk": 2987,
+      "extraction_status_counts_for_present_files": {
+        "extracted": 2986,
+        "error": 1
+      },
+      "missing_from_extraction_manifest": [],
+      "changed_since_extraction": [],
+      "no_extractable_text": [],
+      "extraction_errors": [
+        {
+          "source": "official_rules_pdfs/The UP Gram Nayayalaya Procedure and Practice Rules, 2009_117177ac.pdf",
+          "error": "PdfReadError: Invalid Elementary Object starting with b'\\\\' @9759: b'2 Td\\r\\n(Definitior\\xac )\\\\)) Tj\\r\\n39.6 0 Td\\r\\n(:) Tj\\r\\nEMC\\r\\n/Div <</MCID 95>>\\r\\nBDC\\r\\n60.8'"
+        }
+      ],
+      "download_manifests": [
+        {
+          "manifest": "Data/official_rules_pdfs/central_rules_download_manifest.json",
+          "catalogue_count": 3104,
+          "completed_count": 3104,
+          "result_count": 3104,
+          "finished_at": "2026-11-02T20:20:44.453883+00:00",
+          "status_counts": {
+            "already_downloaded_unverified_checksum": 2987,
+            "missing_english_pdf": 117
+          },
+          "files_matched": 2987,
+          "manifest_files_not_found": [],
+          "catalogue_md5": {
+            "available": 0,
+            "matched": 0,
+            "mismatched": 0,
+            "mismatch_file_sample": []
+          },
+          "captured_sha256": {
+            "available": 0,
+            "matched": 0,
+            "mismatched": 0,
+            "mismatch_file_sample": []
+          }
+        },
+        {
+          "manifest": "Data/official_rules_pdfs/download_manifest.json",
+          "catalogue_count": 3104,
+          "completed_count": 72,
+          "result_count": 72,
+          "finished_at": null,
+          "status_counts": {
+            "already_downloaded_unverified_checksum": 71,
+            "missing_english_pdf": 1
+          },
+          "files_matched": 71,
+          "manifest_files_not_found": [],
+          "catalogue_md5": {
+            "available": 0,
+            "matched": 0,
+            "mismatched": 0,
+            "mismatch_file_sample": []
+          },
+          "captured_sha256": {
+            "available": 0,
+            "matched": 0,
+            "mismatched": 0,
+            "mismatch_file_sample": []
+          }
+        }
+      ],
+      "download_manifest_present": true
+    },
+    "regulations": {
+      "pdf_files_on_disk": 1328,
+      "extraction_status_counts_for_present_files": {
+        "extracted": 1327,
+        "error": 1
+      },
+      "missing_from_extraction_manifest": [],
+      "changed_since_extraction": [],
+      "no_extractable_text": [],
+      "extraction_errors": [
+        {
+          "source": "official_regulations_pdfs/Circular No.-1014 2 2016-CX_61b1bc31.pdf",
+          "error": "LimitReachedError: Maximum /ToUnicode string length exceeded: 1204 > 1024."
+        }
+      ],
+      "download_manifests": [
+        {
+          "manifest": "Data/official_regulations_pdfs/central_regulations_download_manifest.json",
+          "catalogue_count": 1338,
+          "completed_count": 1338,
+          "result_count": 1338,
+          "finished_at": "2026-11-02T20:34:26.957681+00:00",
+          "status_counts": {
+            "downloaded_md5_mismatch": 1328,
+            "missing_english_pdf": 10
+          },
+          "files_matched": 1328,
+          "manifest_files_not_found": [],
+          "catalogue_md5": {
+            "available": 1328,
+            "matched": 0,
+            "mismatched": 1328,
+            "mismatch_file_sample": [
+              "'Fast Track Clearance' for goods imported by eligible importers.- Circular No.15 1998-Customs, dated 11.3.1998_d195051c.pdf",
+              "- Clearance of Green Channel containers directly from the ports - Circular No.16 2005-Customs, dated 11.3.2005_4bb962d6.pdf",
+              "- Declaration of ONGC installations in Bombay High as Designated Area - Circular No.28 1995-Customs, dated 27.3.1995_06e2893a.pdf",
+              "- Import of Pesticides -Common Order dated 05.09.2013 passed by Hon'ble Gujarat High Court in various Civil Applications - Circular No.7 2014-Customs,_582391b4.pdf",
+              "- Import of Pesticides- Circular No.10 2014-Customs, dated 17.10.2014_9565fa63.pdf",
+              "- Instructions regarding Section 28 BA of the Customs Act, 1962.- Circular No.10 2008-Customs, dated 30.6.2008_c75a557b.pdf",
+              "- Measures for expeditious disposal of goods -Procedure for disposal.- Circular No.11 2006-Customs, dated 16.2.2006_9b6d9cb6.pdf",
+              "- Refund of 4 CVD (SAD)-Extension of time upto 15th September, 2011 for using re-credited 4 CVD (SAD) amount in DEPB. Circular No.30 11-Customs dated_eb2be4af.pdf",
+              "- Risk Management System (RMS)- Charter of functions for Risk Management Division and constitution of national local risk management committee- Circul_6905d6bf.pdf",
+              "- Training for the staff of Customs. - Circular No.17 2005-Customs, dated 11.3.2005_53c84ad2.pdf"
+            ]
+          },
+          "captured_sha256": {
+            "available": 0,
+            "matched": 0,
+            "mismatched": 0,
+            "mismatch_file_sample": []
+          }
+        }
+      ],
+      "download_manifest_present": true
+    }
+  },
+  "limitations": [
+    "A matching SHA-256 only proves that a local file matches the bytes captured in its downloader manifest; it does not independently authenticate the publisher's source bytes.",
+    "A matching file size and modification time only indicate that a PDF has not changed since the recorded extraction; they do not prove extraction text is complete or legally accurate.",
+    "Missing download manifests prevent download-level source URL and checksum verification for that collection."
+  ]
+}

@@ -4,14 +4,24 @@ from pydantic import BaseModel
 from typing import List, Optional
 from database import get_db
 from models.conversation import Conversation
+from models.user import User
 from routes.auth import decode_token
+
+from datetime import datetime
 
 router = APIRouter()
 
-def get_current_user(authorization: str = Header(...)):
-    if not authorization.startswith('Bearer '):
-        raise HTTPException(status_code=401, detail='Invalid token format')
-    return decode_token(authorization.split(' ')[1])
+def get_current_user(authorization: Optional[str] = Header(None), db: Session = Depends(get_db)):
+    if not authorization or not authorization.startswith('Bearer '):
+        raise HTTPException(status_code=401, detail='Authentication required')
+    claims = decode_token(authorization.split(' ')[1])
+    try:
+        user_id = int(claims['sub'])
+    except (KeyError, TypeError, ValueError):
+        raise HTTPException(status_code=401, detail='Invalid or expired token')
+    if not db.query(User.id).filter(User.id == user_id).first():
+        raise HTTPException(status_code=401, detail='Invalid or expired token')
+    return claims
 
 class SaveRequest(BaseModel):
     conversation_id: Optional[int] = None
@@ -24,7 +34,7 @@ def get_conversations(user=Depends(get_current_user), db: Session=Depends(get_db
     convos = db.query(Conversation).filter(
         Conversation.user_id == int(user['sub'])
     ).order_by(Conversation.updated_at.desc()).all()
-    return [{'id': c.id, 'title': c.title, 'topic': c.topic, 'updated_at': c.updated_at.isoformat()} for c in convos]
+    return [{'id': c.id, 'title': c.title, 'topic': c.topic, 'updated_at': c.updated_at.isoformat() if c.updated_at else datetime.utcnow().isoformat()} for c in convos]
 
 @router.get('/{conversation_id}')
 def get_conversation(conversation_id: int, user=Depends(get_current_user), db: Session=Depends(get_db)):

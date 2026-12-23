@@ -7,78 +7,269 @@
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-<div class="auth-wrap">
-  <div class="auth-card">
-    <div class="auth-logo">
-      <span>⚖️</span>
-      <h1>Legal Aid Provider</h1>
-      <p>Sign in to save your chat history</p>
+  <div class="auth-wrap">
+    <button class="theme-toggle auth-theme-btn" type="button" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme">🌓</button>
+    <div class="auth-card">
+      <div class="auth-logo">
+        <span class="auth-mark" aria-hidden="true">§</span>
+        <h1>Legal Aid Provider</h1>
+        <p>Sign in to save your chat history &amp; case records</p>
+      </div>
+      <div class="tab-row">
+        <button class="tab-btn active" type="button" id="tab-login" onclick="switchTab('login')">Login</button>
+        <button class="tab-btn" type="button" id="tab-signup" onclick="switchTab('signup')">Sign up</button>
+      </div>
+
+      <!-- Login form -->
+      <div id="form-login">
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" placeholder="you@example.com" onkeydown="if(event.key==='Enter') handleLogin()"/>
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" placeholder="Your password" onkeydown="if(event.key==='Enter') handleLogin()"/>
+        </div>
+        <button class="auth-btn" type="button" id="login-btn" onclick="handleLogin()">Login</button>
+        <div class="text-center mt-4">
+          <a href="forgot-password.html" class="auth-aux-link">Forgot your password?</a>
+        </div>
+      </div>
+
+      <!-- Signup form (2-step email OTP) -->
+      <div id="form-signup" style="display:none;">
+        <!-- Step 1: Account details -->
+        <div id="signup-step-details">
+          <div class="field">
+            <label for="signup-name">Full name</label>
+            <input type="text" id="signup-name" placeholder="Your name" onkeydown="if(event.key==='Enter') handleSignup()"/>
+          </div>
+          <div class="field">
+            <label for="signup-email">Email</label>
+            <input type="email" id="signup-email" placeholder="you@example.com" onkeydown="if(event.key==='Enter') handleSignup()"/>
+          </div>
+          <div class="field">
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" minlength="12" maxlength="72" placeholder="Min 12 characters" onkeydown="if(event.key==='Enter') handleSignup()"/>
+          </div>
+          <button class="auth-btn" type="button" id="signup-btn" onclick="handleSignup()">Send verification code</button>
+        </div>
+
+        <!-- Step 2: Enter 6-digit OTP -->
+        <div id="signup-step-otp" style="display:none;">
+          <div class="otp-banner">
+            We sent a 6-digit code to <strong id="otp-target-email"></strong>. Enter it below to verify your email and create your account.
+          </div>
+          <div class="field">
+            <label for="signup-otp">Verification code (OTP)</label>
+            <input
+              type="text"
+              id="signup-otp"
+              class="otp-input"
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              maxlength="6"
+              placeholder="000000"
+              oninput="this.value=this.value.replace(/\D/g,'').slice(0,6)"
+              onkeydown="if(event.key==='Enter') handleVerifyOtp()"
+            />
+          </div>
+          <button class="auth-btn" type="button" id="verify-otp-btn" onclick="handleVerifyOtp()">Verify &amp; create account</button>
+          <div class="otp-actions">
+            <button type="button" class="otp-link-btn" id="resend-otp-btn" onclick="handleResendOtp()">Resend code</button>
+            <button type="button" class="otp-link-btn" onclick="backToSignupDetails()">Change email</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-success" id="auth-success"></div>
+      <div class="auth-error" id="auth-error"></div>
+      <p class="auth-footer-note">Chats and case records are stored in this local app. <a href="privacy.html">Privacy &amp; data handling</a></p>
+      <div class="text-center mt-4">
+        <a href="index.html" class="auth-aux-link">← Back to home</a>
+      </div>
     </div>
-    <div class="tab-row">
-      <button class="tab-btn active" id="tab-login" onclick="switchTab('login')">Login</button>
-      <button class="tab-btn" id="tab-signup" onclick="switchTab('signup')">Sign up</button>
-    </div>
-    <div id="form-login">
-      <div class="field"><label>Email</label><input type="email" id="login-email" placeholder="you@example.com"/></div>
-      <div class="field"><label>Password</label><input type="password" id="login-password" placeholder="Your password"/></div>
-      <button class="auth-btn" onclick="handleLogin()">Login</button>
-    </div>
-    <div id="form-signup" style="display:none;">
-      <div class="field"><label>Full name</label><input type="text" id="signup-name" placeholder="Your name"/></div>
-      <div class="field"><label>Email</label><input type="email" id="signup-email" placeholder="you@example.com"/></div>
-      <div class="field"><label>Password</label><input type="password" id="signup-password" placeholder="Min 6 characters"/></div>
-      <button class="auth-btn" onclick="handleSignup()">Create account</button>
-    </div>
-    <div class="auth-error" id="auth-error"></div>
   </div>
-</div>
 
-<!-- Add this inside #form-login div, after the login button -->
-<div style="text-align:center; margin-top:14px;">
-  <a href="forgot-password.html"
-     style="font-size:13px; color:var(--muted); text-decoration:none; transition: color 0.18s;"
-     onmouseover="this.style.color='var(--gold)'"
-     onmouseout="this.style.color='var(--muted)'">
-    Forgot your password?
-  </a>
-</div>
+  <script src="auth.js"></script>
+  <script>
+    let pendingSignupEmail = '';
+    let resendCooldownTimer = null;
 
-<script src="auth.js"></script>
-<script>
-  if (isLoggedIn()) window.location.href = 'chat.html';
-  const saved = localStorage.getItem('theme');
-  if (saved) document.documentElement.dataset.theme = saved;
+    function toggleTheme(){ const html=document.documentElement; html.dataset.theme=html.dataset.theme==='light'?'' :'light'; localStorage.setItem('theme',html.dataset.theme); }
+    const saved=localStorage.getItem('theme'); if(saved) document.documentElement.dataset.theme=saved;
 
-  function switchTab(tab) {
-    document.getElementById('form-login').style.display  = tab === 'login'  ? 'block' : 'none';
-    document.getElementById('form-signup').style.display = tab === 'signup' ? 'block' : 'none';
-    document.getElementById('tab-login').classList.toggle('active',  tab === 'login');
-    document.getElementById('tab-signup').classList.toggle('active', tab === 'signup');
-    document.getElementById('auth-error').textContent = '';
-  }
-
-  async function handleLogin() {
-    const email    = document.getElementById('login-email').value.trim();
-    const password = document.getElementById('login-password').value;
-    try {
-      await login(email, password);
-      window.location.href = 'chat.html';
-    } catch(e) {
-      document.getElementById('auth-error').textContent = e.message;
+    function clearMessages(){
+      document.getElementById('auth-error').textContent = '';
+      document.getElementById('auth-success').textContent = '';
     }
-  }
 
-  async function handleSignup() {
-    const name     = document.getElementById('signup-name').value.trim();
-    const email    = document.getElementById('signup-email').value.trim();
-    const password = document.getElementById('signup-password').value;
-    try {
-      await signup(name, email, password);
-      window.location.href = 'chat.html';
-    } catch(e) {
-      document.getElementById('auth-error').textContent = e.message;
+    function switchTab(tab){
+      document.getElementById('form-login').style.display = tab==='login' ? 'block' : 'none';
+      document.getElementById('form-signup').style.display = tab==='signup' ? 'block' : 'none';
+      document.getElementById('tab-login').classList.toggle('active', tab==='login');
+      document.getElementById('tab-signup').classList.toggle('active', tab==='signup');
+      clearMessages();
     }
-  }
-</script>
+
+    function getRedirectTarget(){
+      const next = new URLSearchParams(window.location.search).get('next');
+      const allowedPages = new Set(['chat.html', 'portal.html', 'index.html', 'about.html', 'privacy.html']);
+      return next && allowedPages.has(next) ? next : 'chat.html';
+    }
+
+    function startResendCooldown(seconds){
+      const btn = document.getElementById('resend-otp-btn');
+      if (resendCooldownTimer) clearInterval(resendCooldownTimer);
+      let remaining = Math.max(0, Math.floor(seconds || 60));
+      if (remaining <= 0) {
+        btn.disabled = false;
+        btn.textContent = 'Resend code';
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = `Resend code (${remaining}s)`;
+      resendCooldownTimer = setInterval(() => {
+        remaining -= 1;
+        if (remaining <= 0) {
+          clearInterval(resendCooldownTimer);
+          resendCooldownTimer = null;
+          btn.disabled = false;
+          btn.textContent = 'Resend code';
+        } else {
+          btn.textContent = `Resend code (${remaining}s)`;
+        }
+      }, 1000);
+    }
+
+    function backToSignupDetails(){
+      document.getElementById('signup-step-otp').style.display = 'none';
+      document.getElementById('signup-step-details').style.display = 'block';
+      document.getElementById('signup-otp').value = '';
+      clearMessages();
+    }
+
+    async function handleLogin(){
+      const email = document.getElementById('login-email').value.trim();
+      const password = document.getElementById('login-password').value;
+      const errEl = document.getElementById('auth-error');
+      const btn = document.getElementById('login-btn');
+      clearMessages();
+
+      if (!email || !password) {
+        errEl.textContent = 'Please enter your email and password.';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Logging in...';
+      try {
+        await login(email, password);
+        window.location.href = getRedirectTarget();
+      } catch (err) {
+        errEl.textContent = err.message || 'Login failed.';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Login';
+      }
+    }
+
+    async function handleSignup(){
+      const name = document.getElementById('signup-name').value.trim();
+      const email = document.getElementById('signup-email').value.trim();
+      const password = document.getElementById('signup-password').value;
+      const errEl = document.getElementById('auth-error');
+      const okEl = document.getElementById('auth-success');
+      const btn = document.getElementById('signup-btn');
+      clearMessages();
+
+      if (!name || !email || !password) {
+        errEl.textContent = 'Please fill in all fields.';
+        return;
+      }
+      if (password.length < 12) {
+        errEl.textContent = 'Password must be at least 12 characters.';
+        return;
+      }
+      if (new TextEncoder().encode(password).length > 72) {
+        errEl.textContent = 'Password must be no more than 72 UTF-8 bytes.';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Sending code...';
+      try {
+        const result = await requestSignupOtp(name, email, password);
+        pendingSignupEmail = result.email || email;
+        document.getElementById('signup-password').value = '';
+        document.getElementById('otp-target-email').textContent = pendingSignupEmail;
+        document.getElementById('signup-step-details').style.display = 'none';
+        document.getElementById('signup-step-otp').style.display = 'block';
+        document.getElementById('signup-otp').focus();
+        okEl.textContent = result.message || 'Verification code sent. Check your inbox (and spam folder).';
+        startResendCooldown(result.resend_after_seconds || 60);
+      } catch (err) {
+        errEl.textContent = err.message || 'Could not send verification code.';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Send verification code';
+      }
+    }
+
+    async function handleVerifyOtp(){
+      const otp = document.getElementById('signup-otp').value.trim();
+      const errEl = document.getElementById('auth-error');
+      const okEl = document.getElementById('auth-success');
+      const btn = document.getElementById('verify-otp-btn');
+      clearMessages();
+
+      if (!pendingSignupEmail) {
+        backToSignupDetails();
+        errEl.textContent = 'Please enter your signup details first.';
+        return;
+      }
+      if (!/^\d{6}$/.test(otp)) {
+        errEl.textContent = 'Please enter the 6-digit verification code.';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Verifying...';
+      try {
+        await verifySignupOtp(pendingSignupEmail, otp);
+        okEl.textContent = 'Email verified! Redirecting...';
+        window.location.href = getRedirectTarget();
+      } catch (err) {
+        errEl.textContent = err.message || 'Verification failed.';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Verify & create account';
+      }
+    }
+
+    async function handleResendOtp(){
+      const errEl = document.getElementById('auth-error');
+      const okEl = document.getElementById('auth-success');
+      const btn = document.getElementById('resend-otp-btn');
+      clearMessages();
+
+      if (!pendingSignupEmail) {
+        backToSignupDetails();
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      try {
+        const result = await resendSignupOtp(pendingSignupEmail);
+        okEl.textContent = result.message || 'A new verification code has been sent.';
+        startResendCooldown(result.resend_after_seconds || 60);
+      } catch (err) {
+        errEl.textContent = err.message || 'Could not resend verification code.';
+        btn.disabled = false;
+        btn.textContent = 'Resend code';
+      }
+    }
+  </script>
 </body>
 </html>

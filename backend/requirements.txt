@@ -10,18 +10,22 @@ pymysql
 cryptography
 
 # Authentication & Security
-passlib[bcrypt]
+bcrypt
 python-jose[cryptography]
 python-multipart
 
 # HTTP Client & LLM
 httpx
+requests
 
 # RAG & Machine Learning
 sentence-transformers
 faiss-cpu
 numpy
 torch
+
+# Streamlit UI
+streamlit
 
 # Data Extraction & Utilities
 PyPDF2

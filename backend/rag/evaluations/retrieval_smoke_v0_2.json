@@ -1,0 +1,191 @@
+{
+  "dataset_version": "retrieval-smoke-v0.2",
+  "created_date": "2026-11-03",
+  "purpose": "Synthetic local retrieval regression check including multi-Act context switching; not a representative or practitioner-reviewed legal quality benchmark.",
+  "source_snapshot": {
+    "corpus_file": "Data/legal_rag_corpus.jsonl",
+    "corpus_records": 211691,
+    "languages": [
+      "en",
+      "hi",
+      "ta"
+    ],
+    "source_freshness_verified": false
+  },
+  "queries": [
+    {
+      "query_id": "exact_ni_section_138",
+      "query": "What does Section 138 of the Negotiable Instruments Act, 1881 cover?",
+      "topic": "criminal",
+      "language": "en",
+      "category": "exact_section",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "NIA-SEC-138-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "exact_bns_section_303",
+      "query": "What is the punishment for theft under Section 303 of the Bharatiya Nyaya Sanhita, 2023?",
+      "topic": "criminal",
+      "language": "en",
+      "category": "exact_section",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "BNS-SEC-303-CHUNK-001",
+        "BNS-SEC-303-CHUNK-002",
+        "BNS-SEC-303-CHUNK-003",
+        "BNS-SEC-303-CHUNK-004"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "consumer_refund_english",
+      "query": "An online seller refuses to refund my defective pressure cooker. What legal options may apply?",
+      "topic": "consumer",
+      "language": "en",
+      "category": "everyday_paraphrase",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "unpaid_wages_english",
+      "query": "My employer has delayed my salary and wages for two months. What can I do?",
+      "topic": "employment",
+      "language": "en",
+      "category": "everyday_paraphrase",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CODE_ON_WAGES_2019-SEC-17-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "consumer_refund_hindi",
+      "query": "दोषपूर्ण सामान बेचने वाले दुकानदार ने पैसा वापस करने से मना कर दिया। मैं क्या कर सकता हूँ?",
+      "topic": "consumer",
+      "language": "hi",
+      "category": "multilingual_retrieval",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "consumer_refund_tamil",
+      "query": "குறைபாடுள்ள பொருளுக்குப் பணத்தைத் திருப்பித் தர விற்பனையாளர் மறுக்கிறார். நான் என்ன செய்யலாம்?",
+      "topic": "consumer",
+      "language": "ta",
+      "category": "multilingual_retrieval",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "personal_loan_repayment",
+      "query": "A friend borrowed money and refuses to repay the personal loan. What legal options may apply?",
+      "topic": "contract",
+      "language": "en",
+      "category": "contract_debt",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CONTRACT-SEC-73-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "rent_deposit_state_law_missing",
+      "query": "My landlord refuses to return my rental security deposit. What law applies?",
+      "topic": "property",
+      "language": "en",
+      "category": "no_answer_state_specific",
+      "answerable": false,
+      "expected_evidence_ids": [],
+      "split": "development"
+    },
+    {
+      "query_id": "unknown_named_act",
+      "query": "Can Section 999 of the Imaginary Legal Remedies Act require a refund?",
+      "topic": "consumer",
+      "language": "en",
+      "category": "no_answer_unknown_act",
+      "answerable": false,
+      "expected_evidence_ids": [],
+      "split": "development"
+    },
+    {
+      "query_id": "unknown_section_in_known_act",
+      "query": "Can Section 999 of the Consumer Protection Act, 2019 require a refund?",
+      "topic": "consumer",
+      "language": "en",
+      "category": "no_answer_unknown_section",
+      "answerable": false,
+      "expected_evidence_ids": [],
+      "split": "development"
+    },
+    {
+      "query_id": "exact_consumer_section_86",
+      "query": "What does Section 86 of the Consumer Protection Act, 2019 say about product sellers?",
+      "topic": "consumer",
+      "language": "en",
+      "category": "exact_section",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-86-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "consumer_follow_up_context",
+      "prior_user_messages": [
+        "I bought a defective pressure cooker online, and the seller refused a refund."
+      ],
+      "query": "What should I do next after sending a written complaint?",
+      "topic": "consumer",
+      "language": "en",
+      "category": "follow_up_context",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "switch_negotiable_instruments_to_constitution",
+      "prior_user_messages": [
+        "What does Section 138 of the Negotiable Instruments Act, 1881 cover?"
+      ],
+      "query": "What does Article 21 of the Constitution of India protect?",
+      "topic": null,
+      "language": "en",
+      "category": "multi_act_switch",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CONSTITUTION-ARTICLE-21-CHUNK-001"
+      ],
+      "split": "development"
+    },
+    {
+      "query_id": "switch_constitution_to_consumer_protection",
+      "prior_user_messages": [
+        "What does Article 21 of the Constitution of India protect?"
+      ],
+      "query": "What remedies can the District Commission order under Section 39 of the Consumer Protection Act, 2019?",
+      "topic": "consumer",
+      "language": "en",
+      "category": "multi_act_switch",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "split": "development"
+    }
+  ]
+}

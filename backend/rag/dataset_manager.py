@@ -8,7 +8,7 @@ import os
 
 CORE_DATASET = os.path.join(
     "Data",
-    "unified_legal_dataset_cleaned.jsonl"
+    "All_Acts_dataset.jsonl"
 )
 
 ACTS_DIRECTORY = os.path.join(
@@ -170,12 +170,8 @@ def load_all_legal_records():
 
     core_records = load_core_dataset()
 
-    act_records = load_act_datasets()
-
-    all_records = (
-        core_records +
-        act_records
-    )
+    all_records = core_records
+    act_records = []
 
     print("\n" + "=" * 60)
 

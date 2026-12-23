@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy &amp; Data Handling — Legal Aid Provider</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-brand"><div class="nav-logo" aria-hidden="true">§</div><span class="nav-brand-text">Legal Aid Provider</span></a>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="chat.html" class="nav-link">Chat</a>
+    <a href="portal.html" class="nav-link">My disputes</a>
+    <a href="about.html" class="nav-link">About</a>
+    <button class="theme-toggle" type="button" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme">🌓</button>
+  </div>
+  <button class="hamburger" id="hamburger" type="button" onclick="toggleMenu()" aria-label="Open navigation">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="chat.html" class="nav-link">Chat</a>
+  <a href="portal.html" class="nav-link">My disputes</a>
+  <a href="about.html" class="nav-link">About</a>
+  <button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Toggle theme">🌓 Theme</button>
+</div>
+<main class="prose-section">
+  <div class="prose-card">
+    <p class="section-label">Local prototype</p>
+    <h1 class="section-title">Privacy &amp; Data Handling</h1>
+    <p>This page describes how this local project currently handles information. It is a factual notice, not a legal privacy policy or a guarantee that the project is ready for public deployment.</p>
+
+    <h2>What the app stores</h2>
+    <p>Account name and email, a password hash, and any dispute details you choose to save are stored in the database configured in <code>backend/.env</code> (or the local SQLite demo database when launched with <code>-UseLocalSqlite</code>). When you use chat while signed in, the app automatically saves the conversation title, topic, messages, and timestamps to that database. Password-reset tokens are stored temporarily and expire after 15 minutes.</p>
+
+    <h2>Where chat questions go</h2>
+    <p>The default answer model is Ollama running on this computer. Chat questions and retrieved legal passages are sent to that local Ollama service. If an administrator changes the provider to Gemini, conversation messages are sent to Google's API instead. The website uses system fonts and does not load Google-hosted fonts.</p>
+
+    <h2>Deleting saved information</h2>
+    <p>You can delete saved conversations from the chat history panel, delete individual case records from the portal, or delete your account. Account deletion requires your current password and removes your account, saved conversations, and case records from the active database. This app does not control administrator backups; copies in backups may remain until the administrator removes them. There is no automatic expiration.</p>
+
+    <h2>Email and access</h2>
+    <p>If password-reset email is configured, the reset message is sent through the SMTP service configured by the administrator. The database and any local backups are accessible to people who can access this computer, database account, or project files. Do not enter passwords, identity numbers, bank details, or information you do not want stored locally.</p>
+
+    <h2>Before public use</h2>
+    <p>This project has not had a privacy or security review by a qualified professional. Before exposing it to the internet, define retention and backup-erasure periods, encrypted backups, access controls, an incident process, and a reviewed privacy notice.</p>
+  </div>
+</main>
+<footer><p>Legal information only; no advocate is connected to this local build.</p></footer>
+<script>
+  function toggleTheme() {
+    const html = document.documentElement;
+    html.dataset.theme = html.dataset.theme === 'light' ? '' : 'light';
+    localStorage.setItem('theme', html.dataset.theme);
+  }
+  const saved = localStorage.getItem('theme');
+  if (saved) document.documentElement.dataset.theme = saved;
+  function toggleMenu() {
+    document.getElementById('hamburger').classList.toggle('open');
+    document.getElementById('mobile-menu').classList.toggle('open');
+  }
+</script>
+</body>
+</html>

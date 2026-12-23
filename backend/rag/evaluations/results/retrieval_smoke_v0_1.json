@@ -1,0 +1,303 @@
+{
+  "run_at": "2026-11-03T02:35:46.974005+00:00",
+  "dataset_version": "retrieval-smoke-v0.1",
+  "dataset_purpose": "Synthetic local retrieval smoke check; not a representative or practitioner-reviewed legal quality benchmark.",
+  "k": 5,
+  "corpus_records": 211691,
+  "query_count": 12,
+  "answerable_query_count": 9,
+  "no_answer_query_count": 3,
+  "metrics": {
+    "hit_rate_at_k": 1.0,
+    "mean_recall_at_k": 1.0,
+    "mrr_at_k": 1.0,
+    "no_answer_accuracy": 1.0
+  },
+  "by_category": {
+    "contract_debt": {
+      "queries": 1,
+      "hit_rate_at_k": 1.0,
+      "mean_recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "no_answer_accuracy": null
+    },
+    "everyday_paraphrase": {
+      "queries": 2,
+      "hit_rate_at_k": 1.0,
+      "mean_recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "no_answer_accuracy": null
+    },
+    "exact_section": {
+      "queries": 3,
+      "hit_rate_at_k": 1.0,
+      "mean_recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "no_answer_accuracy": null
+    },
+    "follow_up_context": {
+      "queries": 1,
+      "hit_rate_at_k": 1.0,
+      "mean_recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "no_answer_accuracy": null
+    },
+    "multilingual_retrieval": {
+      "queries": 2,
+      "hit_rate_at_k": 1.0,
+      "mean_recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "no_answer_accuracy": null
+    },
+    "no_answer_state_specific": {
+      "queries": 1,
+      "hit_rate_at_k": null,
+      "mean_recall_at_k": null,
+      "mrr_at_k": null,
+      "no_answer_accuracy": 1.0
+    },
+    "no_answer_unknown_act": {
+      "queries": 1,
+      "hit_rate_at_k": null,
+      "mean_recall_at_k": null,
+      "mrr_at_k": null,
+      "no_answer_accuracy": 1.0
+    },
+    "no_answer_unknown_section": {
+      "queries": 1,
+      "hit_rate_at_k": null,
+      "mean_recall_at_k": null,
+      "mrr_at_k": null,
+      "no_answer_accuracy": 1.0
+    }
+  },
+  "results": [
+    {
+      "query_id": "exact_ni_section_138",
+      "language": "en",
+      "category": "exact_section",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "NIA-SEC-138-CHUNK-001"
+      ],
+      "returned_ids_at_k": [
+        "NIA-SEC-138-CHUNK-001"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 5
+    },
+    {
+      "query_id": "exact_bns_section_303",
+      "language": "en",
+      "category": "exact_section",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "BNS-SEC-303-CHUNK-001",
+        "BNS-SEC-303-CHUNK-002",
+        "BNS-SEC-303-CHUNK-003",
+        "BNS-SEC-303-CHUNK-004"
+      ],
+      "returned_ids_at_k": [
+        "BNS-SEC-303-CHUNK-001",
+        "BNS-SEC-303-CHUNK-002",
+        "BNS-SEC-303-CHUNK-003",
+        "BNS-SEC-303-CHUNK-004"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 5
+    },
+    {
+      "query_id": "consumer_refund_english",
+      "language": "en",
+      "category": "everyday_paraphrase",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "returned_ids_at_k": [
+        "CPA-SEC-39-CHUNK-001",
+        "CPA-SEC-83-CHUNK-001",
+        "PDF-CENTRAL_ACT-6b4d530b1d510f2f-P00033-C003",
+        "CPA-SEC-82-CHUNK-001",
+        "CPA-SEC-84-CHUNK-001"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 24949
+    },
+    {
+      "query_id": "unpaid_wages_english",
+      "language": "en",
+      "category": "everyday_paraphrase",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CODE_ON_WAGES_2019-SEC-17-CHUNK-001"
+      ],
+      "returned_ids_at_k": [
+        "CODE_ON_WAGES_2019-SEC-17-CHUNK-001",
+        "OCCUPATIONAL_SAFETY_HEALTH_AND-SEC-55-CHUNK-001",
+        "CODE_ON_WAGES_2019-SEC-18-CHUNK-001",
+        "PDF-CENTRAL_ACT-e010d90d38bb764e-P00032-C002",
+        "CODE_ON_WAGES_2019-SEC-59-CHUNK-001"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 185
+    },
+    {
+      "query_id": "consumer_refund_hindi",
+      "language": "hi",
+      "category": "multilingual_retrieval",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "returned_ids_at_k": [
+        "CPA-SEC-39-CHUNK-001",
+        "PDF-CENTRAL_ACT-6b4d530b1d510f2f-P00024-C001",
+        "CPA-SEC-38-CHUNK-001",
+        "PDF-CENTRAL_ACT-6b4d530b1d510f2f-P00008-C002",
+        "PDF-CENTRAL_ACT-6b4d530b1d510f2f-P00024-C002"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 497
+    },
+    {
+      "query_id": "consumer_refund_tamil",
+      "language": "ta",
+      "category": "multilingual_retrieval",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "returned_ids_at_k": [
+        "CPA-SEC-39-CHUNK-001",
+        "PDF-CENTRAL_ACT-6b4d530b1d510f2f-P00024-C001",
+        "CPA-SEC-38-CHUNK-001",
+        "CPA-SEC-86-CHUNK-001",
+        "PDF-CENTRAL_ACT-6b4d530b1d510f2f-P00008-C002"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 427
+    },
+    {
+      "query_id": "personal_loan_repayment",
+      "language": "en",
+      "category": "contract_debt",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CONTRACT-SEC-73-CHUNK-001"
+      ],
+      "returned_ids_at_k": [
+        "CONTRACT-SEC-73-CHUNK-001",
+        "PDF-CENTRAL_ACT-1a82e067f216b738-P00032-C001",
+        "PDF-CENTRAL_ACT-1a82e067f216b738-P00027-C001",
+        "CONTRACT-SEC-74-CHUNK-002",
+        "PDF-CENTRAL_ACT-1a82e067f216b738-P00027-C002"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 391
+    },
+    {
+      "query_id": "rent_deposit_state_law_missing",
+      "language": "en",
+      "category": "no_answer_state_specific",
+      "answerable": false,
+      "expected_evidence_ids": [],
+      "returned_ids_at_k": [],
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "reciprocal_rank_at_k": null,
+      "correct_abstention": true,
+      "latency_ms": 322
+    },
+    {
+      "query_id": "unknown_named_act",
+      "language": "en",
+      "category": "no_answer_unknown_act",
+      "answerable": false,
+      "expected_evidence_ids": [],
+      "returned_ids_at_k": [],
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "reciprocal_rank_at_k": null,
+      "correct_abstention": true,
+      "latency_ms": 3
+    },
+    {
+      "query_id": "unknown_section_in_known_act",
+      "language": "en",
+      "category": "no_answer_unknown_section",
+      "answerable": false,
+      "expected_evidence_ids": [],
+      "returned_ids_at_k": [],
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "reciprocal_rank_at_k": null,
+      "correct_abstention": true,
+      "latency_ms": 2
+    },
+    {
+      "query_id": "exact_consumer_section_86",
+      "language": "en",
+      "category": "exact_section",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-86-CHUNK-001"
+      ],
+      "returned_ids_at_k": [
+        "CPA-SEC-86-CHUNK-001"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 5
+    },
+    {
+      "query_id": "consumer_follow_up_context",
+      "language": "en",
+      "category": "follow_up_context",
+      "answerable": true,
+      "expected_evidence_ids": [
+        "CPA-SEC-39-CHUNK-001"
+      ],
+      "returned_ids_at_k": [
+        "CPA-SEC-39-CHUNK-001",
+        "CPA-SEC-38-CHUNK-001",
+        "PDF-CENTRAL_ACT-6b4d530b1d510f2f-P00033-C002",
+        "CPA-SEC-2-CHUNK-004",
+        "PDF-CENTRAL_ACT-6b4d530b1d510f2f-P00033-C003"
+      ],
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "correct_abstention": null,
+      "latency_ms": 465
+    }
+  ],
+  "limitations": [
+    "All questions are synthetic and hand-authored; this smoke set is not representative or practitioner-reviewed.",
+    "Retrieval metrics do not assess answer grounding, claim-level citation support, legal correctness, or source freshness.",
+    "The dataset is development-only; do not use it as a held-out model selection or launch gate."
+  ]
+}

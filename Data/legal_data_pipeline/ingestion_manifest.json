@@ -1,0 +1,5002 @@
+{
+  "dataset_file": "All_Acts_dataset.jsonl",
+  "act_count": 829,
+  "total_chunks": 43423,
+  "invalid_json_lines": 0,
+  "duplicate_chunk_ids_global": 0,
+  "empty_text_records": 0,
+  "chunks_with_source_pages": 771,
+  "chunks_without_source_pages": 42652,
+  "chunks_with_chapter_metadata": 331,
+  "chunks_with_part_metadata": 584,
+  "provision_type_counts": {
+    "preamble": 1,
+    "article": 584,
+    "schedule": 162,
+    "appendix": 24,
+    "section": 42652
+  },
+  "acts": [
+    {
+      "law_code": "AADHAAR_TARGETED_DELIVERY_OF_2",
+      "chunk_count": 84,
+      "source_page_coverage": 0,
+      "source_page_missing": 84
+    },
+    {
+      "law_code": "ACADEMY_OF_SCIENTIFIC_AND_2011",
+      "chunk_count": 50,
+      "source_page_coverage": 0,
+      "source_page_missing": 50
+    },
+    {
+      "law_code": "ACQUIRED_TERRITORIES_MERGER_19",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "ACQUISITION_OF_CERTAIN_AREA_19",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "ACTUARIES_2006",
+      "chunk_count": 65,
+      "source_page_coverage": 0,
+      "source_page_missing": 65
+    },
+    {
+      "law_code": "ADMINISTRATIVE_TRIBUNALS_1985",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "ADMINISTRATORS_GENERAL_1963",
+      "chunk_count": 64,
+      "source_page_coverage": 0,
+      "source_page_missing": 64
+    },
+    {
+      "law_code": "ADMIRALTY_JURISDICTION_AND_SET",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "ADVOCATES_1961",
+      "chunk_count": 108,
+      "source_page_coverage": 0,
+      "source_page_missing": 108
+    },
+    {
+      "law_code": "ADVOCATES_WELFARE_FUND_2001",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "AFRICAN_DEVELOPMENT_BANK_1983",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "AFRICAN_DEVELOPMENT_FUND_1982",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "AGRICULTURAL_AND_PROCESSED_FOO",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "AGRICULTURAL_PRODUCE_GRADING_A",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "AGRICULTURISTS_LOANS_1884",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "AIRPORTS_AUTHORITY_OF_INDIA_19",
+      "chunk_count": 79,
+      "source_page_coverage": 0,
+      "source_page_missing": 79
+    },
+    {
+      "law_code": "AIRPORTS_ECONOMIC_REGULATORY_A",
+      "chunk_count": 62,
+      "source_page_coverage": 0,
+      "source_page_missing": 62
+    },
+    {
+      "law_code": "AIR_FORCE_1950",
+      "chunk_count": 202,
+      "source_page_coverage": 0,
+      "source_page_missing": 202
+    },
+    {
+      "law_code": "AIR_PREVENTION_AND_CONTROL_198",
+      "chunk_count": 78,
+      "source_page_coverage": 0,
+      "source_page_missing": 78
+    },
+    {
+      "law_code": "AJMER_TENANCY_AND_LAND_1950",
+      "chunk_count": 218,
+      "source_page_coverage": 0,
+      "source_page_missing": 218
+    },
+    {
+      "law_code": "ALIGARH_MUSLIM_UNIVERSITY_1920",
+      "chunk_count": 56,
+      "source_page_coverage": 0,
+      "source_page_missing": 56
+    },
+    {
+      "law_code": "ALL_INDIA_COUNCIL_FOR_1987",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "ALL_INDIA_INSTITUTES_OF_1956",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "ALL_INDIA_SERVICES_1951",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "ANAND_MARRIAGE_1909",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "ANCIENT_MONUMENTS_AND_ARCHAEOL",
+      "chunk_count": 73,
+      "source_page_coverage": 0,
+      "source_page_missing": 73
+    },
+    {
+      "law_code": "ANCIENT_MONUMENTS_PRESERVATION",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "ANDHRA_PRADESH_AND_MADRAS_1959",
+      "chunk_count": 58,
+      "source_page_coverage": 0,
+      "source_page_missing": 58
+    },
+    {
+      "law_code": "ANDHRA_PRADESH_AND_MYSORE_1968",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "ANDHRA_PRADESH_LEGISLATIVE_COU",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "ANDHRA_PRADESH_REORGANISATION_",
+      "chunk_count": 119,
+      "source_page_coverage": 0,
+      "source_page_missing": 119
+    },
+    {
+      "law_code": "ANDHRA_STATE_1953",
+      "chunk_count": 74,
+      "source_page_coverage": 0,
+      "source_page_missing": 74
+    },
+    {
+      "law_code": "ANTIQUITIES_AND_ART_TREASURES_",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "ANTI_APARTHEID_UNITED_NATIONS_",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "ANTI_HIJACKING_2016",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "ANUSANDHAN_NATIONAL_RESEARCH_F",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "APPRENTICES_1961",
+      "chunk_count": 61,
+      "source_page_coverage": 0,
+      "source_page_missing": 61
+    },
+    {
+      "law_code": "ARBITRATION",
+      "chunk_count": 116,
+      "source_page_coverage": 0,
+      "source_page_missing": 116
+    },
+    {
+      "law_code": "ARCHITECTS_1972",
+      "chunk_count": 50,
+      "source_page_coverage": 0,
+      "source_page_missing": 50
+    },
+    {
+      "law_code": "ARMED_FORCES_EMERGENCY_DUTIES_",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "ARMED_FORCES_JAMMU_AND_1990",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "ARMED_FORCES_PUNJAB_AND_1983",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "ARMED_FORCES_SPECIAL_POWERS_19",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "ARMED_FORCES_TRIBUNAL_2007",
+      "chunk_count": 49,
+      "source_page_coverage": 0,
+      "source_page_missing": 49
+    },
+    {
+      "law_code": "ARMS",
+      "chunk_count": 67,
+      "source_page_coverage": 0,
+      "source_page_missing": 67
+    },
+    {
+      "law_code": "ARMY_1950",
+      "chunk_count": 207,
+      "source_page_coverage": 0,
+      "source_page_missing": 207
+    },
+    {
+      "law_code": "ARMY_AND_AIR_FORCE_1950",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "ARYA_MARRIAGE_VALIDATION_1937",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "ASIAN_DEVELOPMENT_BANK_1966",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "ASIATIC_SOCIETY_1984",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "ASSAM_ALTERATION_OF_BOUNDARIES",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "ASSAM_REORGANISATION_MEGHALAYA",
+      "chunk_count": 84,
+      "source_page_coverage": 0,
+      "source_page_missing": 84
+    },
+    {
+      "law_code": "ASSAM_RIFLES_2006",
+      "chunk_count": 179,
+      "source_page_coverage": 0,
+      "source_page_missing": 179
+    },
+    {
+      "law_code": "ASSAM_UNIVERSITY_1989",
+      "chunk_count": 53,
+      "source_page_coverage": 0,
+      "source_page_missing": 53
+    },
+    {
+      "law_code": "ASSISTED_REPRODUCTIVE_TECHNOLO",
+      "chunk_count": 49,
+      "source_page_coverage": 0,
+      "source_page_missing": 49
+    },
+    {
+      "law_code": "ATOMIC_ENERGY_1962",
+      "chunk_count": 47,
+      "source_page_coverage": 0,
+      "source_page_missing": 47
+    },
+    {
+      "law_code": "AUROVILLE_FOUNDATION_1988",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "AUTHORITATIVE_TEXTS_CENTRAL_LA",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "BABASAHEB_BHIMRAO_AMBEDKAR_UNI",
+      "chunk_count": 50,
+      "source_page_coverage": 0,
+      "source_page_missing": 50
+    },
+    {
+      "law_code": "BANARAS_HINDU_UNIVERSITY_1915",
+      "chunk_count": 41,
+      "source_page_coverage": 0,
+      "source_page_missing": 41
+    },
+    {
+      "law_code": "BANKERS_BOOKS_EVIDENCE_1891",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "BANKING_COMPANIES_ACQUISITION_",
+      "chunk_count": 112,
+      "source_page_coverage": 0,
+      "source_page_missing": 112
+    },
+    {
+      "law_code": "BANKING_REGULATION_1949",
+      "chunk_count": 244,
+      "source_page_coverage": 0,
+      "source_page_missing": 244
+    },
+    {
+      "law_code": "BANNING_OF_UNREGULATED_DEPOSIT",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "BENGAL_AGRA_AND_ASSAM_1887",
+      "chunk_count": 56,
+      "source_page_coverage": 0,
+      "source_page_missing": 56
+    },
+    {
+      "law_code": "BENGAL_BONDED_WAREHOUSE_ASSOCI",
+      "chunk_count": 41,
+      "source_page_coverage": 0,
+      "source_page_missing": 41
+    },
+    {
+      "law_code": "BENGAL_EMBANKMENT_1855",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "BENGAL_GHATWALI_LAND_1859",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "BENGAL_LAND_REVENUE_SALES_1859",
+      "chunk_count": 63,
+      "source_page_coverage": 0,
+      "source_page_missing": 63
+    },
+    {
+      "law_code": "BENGAL_MILITARY_POLICE_1892",
+      "chunk_count": 15,
+      "source_page_coverage": 0,
+      "source_page_missing": 15
+    },
+    {
+      "law_code": "BETWA_RIVER_BOARD_1976",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "BHARATIYA_VAYUYAN_ADHINIYAM_20",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "BHOPAL_GAS_LEAK_DISASTER_1985",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "BIHAR_AND_UTTAR_PRADESH_1968",
+      "chunk_count": 41,
+      "source_page_coverage": 0,
+      "source_page_missing": 41
+    },
+    {
+      "law_code": "BIHAR_AND_WEST_BENGAL_1956",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "BIHAR_LAND_REFORMS_LAWS_1969",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "BIHAR_REORGANISATION_2000",
+      "chunk_count": 102,
+      "source_page_coverage": 0,
+      "source_page_missing": 102
+    },
+    {
+      "law_code": "BIHAR_VALUE_ADDED_TAX_2005",
+      "chunk_count": 155,
+      "source_page_coverage": 0,
+      "source_page_missing": 155
+    },
+    {
+      "law_code": "BILATERAL_NETTING_OF_QUALIFIED",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "BILLS_OF_LADING_2025",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "BIOLOGICAL_DIVERSITY_2002",
+      "chunk_count": 83,
+      "source_page_coverage": 0,
+      "source_page_missing": 83
+    },
+    {
+      "law_code": "BIRD_AND_COMPANY_LIMITED_1980",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "BIRTHS_DEATHS_AND_MARRIAGES_18",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "BLACK_MONEY_UNDISCLOSED_FOREIG",
+      "chunk_count": 103,
+      "source_page_coverage": 0,
+      "source_page_missing": 103
+    },
+    {
+      "law_code": "BNS",
+      "chunk_count": 417,
+      "source_page_coverage": 0,
+      "source_page_missing": 417
+    },
+    {
+      "law_code": "BNSS",
+      "chunk_count": 618,
+      "source_page_coverage": 0,
+      "source_page_missing": 618
+    },
+    {
+      "law_code": "BOILERS_2025",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "BOMBAY_CIVIL_COURT_S_1869",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "BOMBAY_RENT_FREE_ESTATES_1851",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "BOMBAY_REORGANISATION_1960",
+      "chunk_count": 105,
+      "source_page_coverage": 0,
+      "source_page_missing": 105
+    },
+    {
+      "law_code": "BOMBAY_REVENUE_JURISDICTION_18",
+      "chunk_count": 22,
+      "source_page_coverage": 0,
+      "source_page_missing": 22
+    },
+    {
+      "law_code": "BONDED_LABOUR_SYSTEM_ABOLITION",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "BORDER_SECURITY_FORCE_1968",
+      "chunk_count": 148,
+      "source_page_coverage": 0,
+      "source_page_missing": 148
+    },
+    {
+      "law_code": "BRAHMAPUTRA_BOARD_1980",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "BRITISH_INDIA_CORPORATION_LIMI",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "BROACH_AND_KAIRA_INCUMBERED_18",
+      "chunk_count": 28,
+      "source_page_coverage": 0,
+      "source_page_missing": 28
+    },
+    {
+      "law_code": "BSA",
+      "chunk_count": 192,
+      "source_page_coverage": 0,
+      "source_page_missing": 192
+    },
+    {
+      "law_code": "BUREAU_OF_INDIAN_STANDARDS_201",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    },
+    {
+      "law_code": "CABLE_TELEVISION_NETWORKS_REGU",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "CALCUTTA_HIGH_COURT_EXTENSION_",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "CALCUTTA_HIGH_COURT_JURISDICTI",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "CALCUTTA_LAND_REVENUE_1856",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "CALCUTTA_METRO_RAILWAY_OPERATI",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "CALCUTTA_PORT_PILOTAGE_1948",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "CANTONMENTS_2006",
+      "chunk_count": 410,
+      "source_page_coverage": 0,
+      "source_page_missing": 410
+    },
+    {
+      "law_code": "CANTONMENTS_EXTENSION_OF_RENT_",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "CARDAMOM_1965",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "CARRIAGE_BY_AIR_1972",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "CARRIAGE_BY_ROAD_2007",
+      "chunk_count": 28,
+      "source_page_coverage": 0,
+      "source_page_missing": 28
+    },
+    {
+      "law_code": "CARRIAGE_OF_GOODS_BY_2025",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "CATTLE_TRESPASS_1871",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "CENSUS_1948",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "CENTRAL_AGRICULTURAL_UNIVERSIT",
+      "chunk_count": 48,
+      "source_page_coverage": 0,
+      "source_page_missing": 48
+    },
+    {
+      "law_code": "CENTRAL_BOARDS_OF_REVENUE_1963",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "CENTRAL_EDUCATIONAL_INSTITUTIO",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "CENTRAL_EXCISE_1944",
+      "chunk_count": 203,
+      "source_page_coverage": 0,
+      "source_page_missing": 203
+    },
+    {
+      "law_code": "CENTRAL_GOODS_AND_SERVICES_201",
+      "chunk_count": 347,
+      "source_page_coverage": 0,
+      "source_page_missing": 347
+    },
+    {
+      "law_code": "CENTRAL_INDUSTRIAL_SECURITY_FO",
+      "chunk_count": 31,
+      "source_page_coverage": 0,
+      "source_page_missing": 31
+    },
+    {
+      "law_code": "CENTRAL_LAWS_EXTENSION_TO_1968",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "CENTRAL_LAWS_EXTENSION_TO_1993",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "CENTRAL_PROVINCES_COURT_OF_189",
+      "chunk_count": 41,
+      "source_page_coverage": 0,
+      "source_page_missing": 41
+    },
+    {
+      "law_code": "CENTRAL_PROVINCES_FINANCIAL_CO",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "CENTRAL_PROVINCES_LAND_REVENUE",
+      "chunk_count": 166,
+      "source_page_coverage": 0,
+      "source_page_missing": 166
+    },
+    {
+      "law_code": "CENTRAL_PROVINCES_TENANCY_1898",
+      "chunk_count": 110,
+      "source_page_coverage": 0,
+      "source_page_missing": 110
+    },
+    {
+      "law_code": "CENTRAL_RESERVE_POLICE_FORCE_1",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "CENTRAL_ROAD_AND_INFRASTRUCTUR",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "CENTRAL_SALES_TAX_1956",
+      "chunk_count": 60,
+      "source_page_coverage": 0,
+      "source_page_missing": 60
+    },
+    {
+      "law_code": "CENTRAL_SANSKRIT_UNIVERSITIES_",
+      "chunk_count": 58,
+      "source_page_coverage": 0,
+      "source_page_missing": 58
+    },
+    {
+      "law_code": "CENTRAL_SILK_BOARD_1948",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "CENTRAL_UNIVERSITIES_2009",
+      "chunk_count": 66,
+      "source_page_coverage": 0,
+      "source_page_missing": 66
+    },
+    {
+      "law_code": "CENTRAL_VIGILANCE_COMMISSION_2",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "CESS_AND_OTHER_TAXES_1992",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "CHANDIGARH_DELEGATION_OF_POWER",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "CHANDIGARH_DISTURBED_AREAS_198",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "CHARITABLE_AND_RELIGIOUS_TRUST",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "CHARITABLE_ENDOWMENTS_1890",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "CHARTERED_ACCOUNTANTS_1949",
+      "chunk_count": 72,
+      "source_page_coverage": 0,
+      "source_page_missing": 72
+    },
+    {
+      "law_code": "CHEMICAL_WEAPONS_CONVENTION_20",
+      "chunk_count": 64,
+      "source_page_coverage": 0,
+      "source_page_missing": 64
+    },
+    {
+      "law_code": "CHIEF_ELECTION_COMMISSIONER_AN",
+      "chunk_count": 22,
+      "source_page_coverage": 0,
+      "source_page_missing": 22
+    },
+    {
+      "law_code": "CHILD_AND_ADOLESCENT_LABOUR_19",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "CHIT_FUNDS_1982",
+      "chunk_count": 104,
+      "source_page_coverage": 0,
+      "source_page_missing": 104
+    },
+    {
+      "law_code": "CHUTIA_NAGPUR_ENCUMBERED_ESTAT",
+      "chunk_count": 24,
+      "source_page_coverage": 0,
+      "source_page_missing": 24
+    },
+    {
+      "law_code": "CIGARETTES_AND_OTHER_TOBACCO",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "CINEMATOGRAPH_1952",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "CITIZENSHIP_1955",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "CITY_OF_BOMBAY_MUNICIPAL_1888",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "CIVIL_DEFENCE_1968",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "CIVIL_LIABILITY_FOR_NUCLEAR_20",
+      "chunk_count": 56,
+      "source_page_coverage": 0,
+      "source_page_missing": 56
+    },
+    {
+      "law_code": "CLINICAL_ESTABLISHMENTS_REGIST",
+      "chunk_count": 65,
+      "source_page_coverage": 0,
+      "source_page_missing": 65
+    },
+    {
+      "law_code": "COAL_BEARING_AREAS_ACQUISITION",
+      "chunk_count": 38,
+      "source_page_coverage": 0,
+      "source_page_missing": 38
+    },
+    {
+      "law_code": "COAL_INDIA_REGULATION_OF_2000",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "COAL_MINES_LABOUR_WELFARE_1986",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "COAL_MINES_PROVIDENT_FUND_1948",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "COAL_MINES_SPECIAL_PROVISIONS_",
+      "chunk_count": 46,
+      "source_page_coverage": 0,
+      "source_page_missing": 46
+    },
+    {
+      "law_code": "COASTAL_AQUACULTURE_AUTHORITY_",
+      "chunk_count": 31,
+      "source_page_coverage": 0,
+      "source_page_missing": 31
+    },
+    {
+      "law_code": "COASTAL_SHIPPING_2025",
+      "chunk_count": 45,
+      "source_page_coverage": 0,
+      "source_page_missing": 45
+    },
+    {
+      "law_code": "COAST_GUARD_1978",
+      "chunk_count": 130,
+      "source_page_coverage": 0,
+      "source_page_missing": 130
+    },
+    {
+      "law_code": "COCONUT_DEVELOPMENT_BOARD_1979",
+      "chunk_count": 28,
+      "source_page_coverage": 0,
+      "source_page_missing": 28
+    },
+    {
+      "law_code": "CODE_OF_CIVIL_PROCEDURE_1908",
+      "chunk_count": 211,
+      "source_page_coverage": 0,
+      "source_page_missing": 211
+    },
+    {
+      "law_code": "CODE_ON_SOCIAL_SECURITY_2020",
+      "chunk_count": 271,
+      "source_page_coverage": 0,
+      "source_page_missing": 271
+    },
+    {
+      "law_code": "CODE_ON_WAGES_2019",
+      "chunk_count": 93,
+      "source_page_coverage": 0,
+      "source_page_missing": 93
+    },
+    {
+      "law_code": "COFFEE_1942",
+      "chunk_count": 64,
+      "source_page_coverage": 0,
+      "source_page_missing": 64
+    },
+    {
+      "law_code": "COINAGE_2011",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "COIR_INDUSTRY_1953",
+      "chunk_count": 31,
+      "source_page_coverage": 0,
+      "source_page_missing": 31
+    },
+    {
+      "law_code": "COLLECTION_OF_STATISTICS_2008",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "COMMERCIAL_COURTS_2015",
+      "chunk_count": 31,
+      "source_page_coverage": 0,
+      "source_page_missing": 31
+    },
+    {
+      "law_code": "COMMERCIAL_DOCUMENTS_EVIDENCE_",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "COMMISSIONS_FOR_PROTECTION_OF_",
+      "chunk_count": 38,
+      "source_page_coverage": 0,
+      "source_page_missing": 38
+    },
+    {
+      "law_code": "COMMISSIONS_OF_INQUIRY_1952",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "COMMISSION_FOR_AIR_QUALITY_202",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "COMMISSION_OF_SATI_PREVENTION_",
+      "chunk_count": 22,
+      "source_page_coverage": 0,
+      "source_page_missing": 22
+    },
+    {
+      "law_code": "COMPANIES",
+      "chunk_count": 815,
+      "source_page_coverage": 0,
+      "source_page_missing": 815
+    },
+    {
+      "law_code": "COMPANIES_DONATIONS_TO_NATIONA",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "COMPANIES_PROFITS_SURTAX_1964",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "COMPANY_SECRETARIES_1980",
+      "chunk_count": 72,
+      "source_page_coverage": 0,
+      "source_page_missing": 72
+    },
+    {
+      "law_code": "COMPENSATORY_AFFORESTATION_FUN",
+      "chunk_count": 46,
+      "source_page_coverage": 0,
+      "source_page_missing": 46
+    },
+    {
+      "law_code": "COMPETITION_2002",
+      "chunk_count": 145,
+      "source_page_coverage": 0,
+      "source_page_missing": 145
+    },
+    {
+      "law_code": "COMPTROLLER_AUDITOR_GENERAL_S_",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "CONSERVATION_OF_FOREIGN_EXCHAN",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "CONSTITUTION",
+      "chunk_count": 771,
+      "source_page_coverage": 771,
+      "source_page_missing": 0
+    },
+    {
+      "law_code": "CONTEMPT_OF_COURTS_1971",
+      "chunk_count": 27,
+      "source_page_coverage": 0,
+      "source_page_missing": 27
+    },
+    {
+      "law_code": "CONTINGENCY_FUND_OF_INDIA_1950",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "CONTRACT",
+      "chunk_count": 281,
+      "source_page_coverage": 0,
+      "source_page_missing": 281
+    },
+    {
+      "law_code": "CONTROL_OF_NATIONAL_HIGHWAYS_2",
+      "chunk_count": 59,
+      "source_page_coverage": 0,
+      "source_page_missing": 59
+    },
+    {
+      "law_code": "COPYRIGHT_1957",
+      "chunk_count": 147,
+      "source_page_coverage": 0,
+      "source_page_missing": 147
+    },
+    {
+      "law_code": "COST_ACCOUNTANTS_1959",
+      "chunk_count": 67,
+      "source_page_coverage": 0,
+      "source_page_missing": 67
+    },
+    {
+      "law_code": "COURT_FEES_1870",
+      "chunk_count": 67,
+      "source_page_coverage": 0,
+      "source_page_missing": 67
+    },
+    {
+      "law_code": "CO_OPERATIVE_SOCIETIES_1912",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "CPA",
+      "chunk_count": 136,
+      "source_page_coverage": 0,
+      "source_page_missing": 136
+    },
+    {
+      "law_code": "CREDIT_INFORMATION_COMPANIES_R",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "CRIMINAL_PROCEDURE_IDENTIFICAT",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "CUSTOMS_1962",
+      "chunk_count": 392,
+      "source_page_coverage": 0,
+      "source_page_missing": 392
+    },
+    {
+      "law_code": "CUSTOMS_TARIFF_1975",
+      "chunk_count": 50,
+      "source_page_coverage": 0,
+      "source_page_missing": 50
+    },
+    {
+      "law_code": "CUTCHI_MEMONS_1938",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "DADRA_AND_NAGAR_HAVELI_1961",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "DADRA_AND_NAGAR_HAVELI_2019",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "DAKSHINA_BHARAT_HINDI_PRACHAR_",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "DALMIA_DADRI_CEMENT_LIMITED_19",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "DAMODAR_VALLEY_CORPORATION_194",
+      "chunk_count": 61,
+      "source_page_coverage": 0,
+      "source_page_missing": 61
+    },
+    {
+      "law_code": "DAM_SAFETY_2021",
+      "chunk_count": 63,
+      "source_page_coverage": 0,
+      "source_page_missing": 63
+    },
+    {
+      "law_code": "DEHRA_DUN_1871",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "DEKKHAN_AGRICULTURISTS_RELIEF_",
+      "chunk_count": 63,
+      "source_page_coverage": 0,
+      "source_page_missing": 63
+    },
+    {
+      "law_code": "DELHI_AND_AJMER_MERWARA_1948",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "DELHI_APARTMENT_OWNERSHIP_1986",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "DELHI_DEVELOPMENT_1957",
+      "chunk_count": 93,
+      "source_page_coverage": 0,
+      "source_page_missing": 93
+    },
+    {
+      "law_code": "DELHI_HIGH_COURT_1966",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "DELHI_LANDS_RESTRICTIONS_ON_19",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "DELHI_LAND_HOLDINGS_CEILING_19",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "DELHI_MOTOR_VEHICLES_TAXATION_",
+      "chunk_count": 28,
+      "source_page_coverage": 0,
+      "source_page_missing": 28
+    },
+    {
+      "law_code": "DELHI_MUNICIPAL_CORPORATION_19",
+      "chunk_count": 683,
+      "source_page_coverage": 0,
+      "source_page_missing": 683
+    },
+    {
+      "law_code": "DELHI_POLICE_1978",
+      "chunk_count": 168,
+      "source_page_coverage": 0,
+      "source_page_missing": 168
+    },
+    {
+      "law_code": "DELHI_PRIMARY_EDUCATION_1960",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "DELHI_RENT_CONTROL_1958",
+      "chunk_count": 89,
+      "source_page_coverage": 0,
+      "source_page_missing": 89
+    },
+    {
+      "law_code": "DELHI_SALES_TAX_1975",
+      "chunk_count": 114,
+      "source_page_coverage": 0,
+      "source_page_missing": 114
+    },
+    {
+      "law_code": "DELHI_SCHOOL_EDUCATION_1973",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "DELHI_SIKH_GURDWARAS_1971",
+      "chunk_count": 48,
+      "source_page_coverage": 0,
+      "source_page_missing": 48
+    },
+    {
+      "law_code": "DELHI_SPECIAL_POLICE_ESTABLISH",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "DELHI_UNIVERSITY_1922",
+      "chunk_count": 58,
+      "source_page_coverage": 0,
+      "source_page_missing": 58
+    },
+    {
+      "law_code": "DELHI_URBAN_AREAS_TENANT_1961",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "DELHI_URBAN_ART_COMMISSION_197",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "DELIMITATION_2002",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "DELIVERY_OF_BOOKS_AND_1954",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "DEO_ESTATE",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "DEPARTMENTALISATION_OF_UNION_A",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "DEPARTMENTAL_INQUIRIES_ENFORCE",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "DEPOSITORIES_1996",
+      "chunk_count": 66,
+      "source_page_coverage": 0,
+      "source_page_missing": 66
+    },
+    {
+      "law_code": "DEPOSIT_INSURANCE_AND_CREDIT_1",
+      "chunk_count": 79,
+      "source_page_coverage": 0,
+      "source_page_missing": 79
+    },
+    {
+      "law_code": "DESIGNS_2000",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "DESTRUCTION_OF_RECORDS_1917",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "DESTRUCTIVE_INSECTS_AND_PESTS_",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "DIGITAL_PERSONAL_DATA_PROTECTI",
+      "chunk_count": 60,
+      "source_page_coverage": 0,
+      "source_page_missing": 60
+    },
+    {
+      "law_code": "DIPLOMATIC_AND_CONSULAR_OFFICE",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "DIPLOMATIC_RELATIONS_VIENNA_CO",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "DIRECT_TAX_VIVAD_SE_2020",
+      "chunk_count": 20,
+      "source_page_coverage": 0,
+      "source_page_missing": 20
+    },
+    {
+      "law_code": "DISASTER_MANAGEMENT_2005",
+      "chunk_count": 110,
+      "source_page_coverage": 0,
+      "source_page_missing": 110
+    },
+    {
+      "law_code": "DISSOLUTION_OF_MUSLIM_MARRIAGE",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "DISTURBED_AREAS_SPECIAL_COURTS",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "DIVORCE_1869",
+      "chunk_count": 65,
+      "source_page_coverage": 0,
+      "source_page_missing": 65
+    },
+    {
+      "law_code": "DOCK_WORKERS_REGULATION_OF_194",
+      "chunk_count": 20,
+      "source_page_coverage": 0,
+      "source_page_missing": 20
+    },
+    {
+      "law_code": "DOCK_WORKERS_REGULATION_OF_199",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "DOWRY",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "DRUGS_AND_COSMETICS_1940",
+      "chunk_count": 118,
+      "source_page_coverage": 0,
+      "source_page_missing": 118
+    },
+    {
+      "law_code": "DRUGS_AND_MAGIC_REMEDIES_1954",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "DR_RAJENDRA_PRASAD_CENTRAL_201",
+      "chunk_count": 53,
+      "source_page_coverage": 0,
+      "source_page_missing": 53
+    },
+    {
+      "law_code": "DURGAH_KHAWAJA_SAHEB_1955",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "EASEMENTS_EXTENDING_ACT_5_1882",
+      "chunk_count": 1,
+      "source_page_coverage": 0,
+      "source_page_missing": 1
+    },
+    {
+      "law_code": "EAST_PUNJAB_URBAN_RENT_1974",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "ECONOMIC_OFFENCES_INAPPLICABIL",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "ELECTION_LAWS_EXTENSION_TO_197",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "ELECTRICITY_2003",
+      "chunk_count": 243,
+      "source_page_coverage": 0,
+      "source_page_missing": 243
+    },
+    {
+      "law_code": "EMBLEMS_AND_NAMES_PREVENTION_1",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "EMIGRATION_1983",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "EMPLOYMENT_OF_MANUAL_SCAVENGER",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "ENEMY_PROPERTY_1968",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "ENERGY_CONSERVATION_2001",
+      "chunk_count": 86,
+      "source_page_coverage": 0,
+      "source_page_missing": 86
+    },
+    {
+      "law_code": "ENGLISH_AND_FOREIGN_LANGUAGES_",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "ENVIRONMENT_PROTECTION_1986",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "EPIDEMIC_DISEASES_1897",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "ESSENTIAL_COMMODITIES_1955",
+      "chunk_count": 53,
+      "source_page_coverage": 0,
+      "source_page_missing": 53
+    },
+    {
+      "law_code": "ESSENTIAL_SERVICES_MAINTENANCE",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "EXPENDITURE_TAX_1987",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "EXPLOSIVES_1884",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "EXPLOSIVE_SUBSTANCES_1908",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "EXPORT_IMPORT_BANK_OF_1981",
+      "chunk_count": 48,
+      "source_page_coverage": 0,
+      "source_page_missing": 48
+    },
+    {
+      "law_code": "EXPORT_QUALITY_CONTROL_AND_196",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "EXTENDING_CERTAIN_ACTS_TO_1852",
+      "chunk_count": 1,
+      "source_page_coverage": 0,
+      "source_page_missing": 1
+    },
+    {
+      "law_code": "EXTRADITION_1962",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "FACTORING_REGULATION_2011",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "FAMILY_COURTS_1984",
+      "chunk_count": 26,
+      "source_page_coverage": 0,
+      "source_page_missing": 26
+    },
+    {
+      "law_code": "FARIDABAD_DEVELOPMENT_CORPORAT",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "FARM_LAWS_REPEAL_2021",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "FATAL_ACCIDENTS_1855",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "FINANCE_COMMISSION_MISCELLANEO",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "FISCAL_RESPONSIBILITY_AND_BUDG",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "FOOD_CORPORATIONS_1964",
+      "chunk_count": 55,
+      "source_page_coverage": 0,
+      "source_page_missing": 55
+    },
+    {
+      "law_code": "FOOD_SAFETY_AND_STANDARDS_2006",
+      "chunk_count": 135,
+      "source_page_coverage": 0,
+      "source_page_missing": 135
+    },
+    {
+      "law_code": "FOOTWEAR_DESIGN_AND_DEVELOPMEN",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "FOREIGNERS_LAW_APPLICATION_AND",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "FOREIGN_AIRCRAFT_EXEMPTION_FRO",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "FOREIGN_CONTRIBUTION_REGULATIO",
+      "chunk_count": 69,
+      "source_page_coverage": 0,
+      "source_page_missing": 69
+    },
+    {
+      "law_code": "FOREIGN_EXCHANGE_MANAGEMENT_19",
+      "chunk_count": 68,
+      "source_page_coverage": 0,
+      "source_page_missing": 68
+    },
+    {
+      "law_code": "FOREIGN_MARRIAGE_1969",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "FOREIGN_TRADE_DEVELOPMENT_AND_",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "FORFEITED_DEPOSITS_1850",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "FORMER_SECRETARY_OF_STATE_1972",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "FORWARD_CONTRACTS_REGULATION_1",
+      "chunk_count": 59,
+      "source_page_coverage": 0,
+      "source_page_missing": 59
+    },
+    {
+      "law_code": "FUGITIVE_ECONOMIC_OFFENDERS_20",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "GENERAL_CLAUSES_1897",
+      "chunk_count": 46,
+      "source_page_coverage": 0,
+      "source_page_missing": 46
+    },
+    {
+      "law_code": "GENERAL_INSURANCE_BUSINESS_NAT",
+      "chunk_count": 58,
+      "source_page_coverage": 0,
+      "source_page_missing": 58
+    },
+    {
+      "law_code": "GENEVA_CONVENTIONS_1960",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "GEOGRAPHICAL_INDICATIONS_OF_GO",
+      "chunk_count": 105,
+      "source_page_coverage": 0,
+      "source_page_missing": 105
+    },
+    {
+      "law_code": "GIFT_TAX_1958",
+      "chunk_count": 99,
+      "source_page_coverage": 0,
+      "source_page_missing": 99
+    },
+    {
+      "law_code": "GOA_DAMAN_AND_DIU_1962",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "GOA_DAMAN_AND_DIU_1965",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "GOA_DAMAN_AND_DIU_1987",
+      "chunk_count": 100,
+      "source_page_coverage": 0,
+      "source_page_missing": 100
+    },
+    {
+      "law_code": "GOLD_BONDS_IMMUNITIES_AND_1993",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "GOODS_AND_SERVICES_TAX_2017",
+      "chunk_count": 22,
+      "source_page_coverage": 0,
+      "source_page_missing": 22
+    },
+    {
+      "law_code": "GOVERNMENT_BUILDINGS_1899",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "GOVERNMENT_OF_NATIONAL_CAPITAL",
+      "chunk_count": 79,
+      "source_page_coverage": 0,
+      "source_page_missing": 79
+    },
+    {
+      "law_code": "GOVERNMENT_OF_UNION_TERRITORIE",
+      "chunk_count": 83,
+      "source_page_coverage": 0,
+      "source_page_missing": 83
+    },
+    {
+      "law_code": "GOVERNMENT_SAVINGS_PROMOTION_1",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "GOVERNMENT_SECURITIES_2006",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "GOVERNORS_EMOLUMENTS_ALLOWANCE",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "GRAM_NYAYALAYAS_2008",
+      "chunk_count": 41,
+      "source_page_coverage": 0,
+      "source_page_missing": 41
+    },
+    {
+      "law_code": "GUARDIANS_AND_WARDS_1890",
+      "chunk_count": 58,
+      "source_page_coverage": 0,
+      "source_page_missing": 58
+    },
+    {
+      "law_code": "HAJ_COMMITTEE_2002",
+      "chunk_count": 55,
+      "source_page_coverage": 0,
+      "source_page_missing": 55
+    },
+    {
+      "law_code": "HANDLOOMS_RESERVATION_OF_ARTIC",
+      "chunk_count": 20,
+      "source_page_coverage": 0,
+      "source_page_missing": 20
+    },
+    {
+      "law_code": "HARYANA_AND_PUNJAB_AGRICULTURA",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "HARYANA_AND_UTTAR_PRADESH_1979",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "HEALTH_SECURITY_SE_NATIONAL_20",
+      "chunk_count": 59,
+      "source_page_coverage": 0,
+      "source_page_missing": 59
+    },
+    {
+      "law_code": "HIGH_COURTS_SEALS_1950",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "HIGH_COURT_AT_BOMBAY_1981",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "HIGH_COURT_AT_PATNA_1976",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "HIGH_COURT_JUDGES_SALARIES_195",
+      "chunk_count": 45,
+      "source_page_coverage": 0,
+      "source_page_missing": 45
+    },
+    {
+      "law_code": "HIMACHAL_PRADESH_AND_BILASPUR_",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "HINDI_SAHITYA_SAMMELAN_1962",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "HINDU_ADOPTIONS_AND_MAINTENANC",
+      "chunk_count": 32,
+      "source_page_coverage": 0,
+      "source_page_missing": 32
+    },
+    {
+      "law_code": "HINDU_DISPOSITION_OF_PROPERTY_",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "HINDU_GAINS_OF_LEARNING_1930",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "HINDU_MARRIAGE_1955",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "HINDU_MINORITY_AND_GUARDIANSHI",
+      "chunk_count": 15,
+      "source_page_coverage": 0,
+      "source_page_missing": 15
+    },
+    {
+      "law_code": "HINDU_SUCCESSION_1956",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "HIND_CYCLES_LIMITED_AND_1980",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "HOTEL_RECEIPTS_TAX_1980",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "HUMAN_IMMUNODEFICIENCY_VIRUS_A",
+      "chunk_count": 58,
+      "source_page_coverage": 0,
+      "source_page_missing": 58
+    },
+    {
+      "law_code": "ILLEGAL_MIGRANTS_DETERMINATION",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "IMMIGRANTS_EXPULSION_FROM_ASSA",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "IMMIGRATION_AND_FOREIGNERS_202",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "IMMORAL_TRAFFIC_PREVENTION_195",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    },
+    {
+      "law_code": "IMPROVEMENTS_IN_TOWNS_1850",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "INCHEK_TYRES_LIMITED_AND_1984",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "INDECENT_REPRESENTATION_OF_WOM",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "INDIAN_ANTARCTIC_2022",
+      "chunk_count": 67,
+      "source_page_coverage": 0,
+      "source_page_missing": 67
+    },
+    {
+      "law_code": "INDIAN_CHRISTIAN_MARRIAGE_1872",
+      "chunk_count": 89,
+      "source_page_coverage": 0,
+      "source_page_missing": 89
+    },
+    {
+      "law_code": "INDIAN_COUNCIL_OF_WORLD_2001",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "INDIAN_EASEMENTS_1882",
+      "chunk_count": 72,
+      "source_page_coverage": 0,
+      "source_page_missing": 72
+    },
+    {
+      "law_code": "INDIAN_FOREST_1927",
+      "chunk_count": 181,
+      "source_page_coverage": 0,
+      "source_page_missing": 181
+    },
+    {
+      "law_code": "INDIAN_INSTITUTES_OF_INFORMATI",
+      "chunk_count": 120,
+      "source_page_coverage": 0,
+      "source_page_missing": 120
+    },
+    {
+      "law_code": "INDIAN_INSTITUTE_OF_MANAGEMENT",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "INDIAN_INSTITUTE_OF_PETROLEUM_",
+      "chunk_count": 49,
+      "source_page_coverage": 0,
+      "source_page_missing": 49
+    },
+    {
+      "law_code": "INDIAN_MARITIME_UNIVERSITY_200",
+      "chunk_count": 61,
+      "source_page_coverage": 0,
+      "source_page_missing": 61
+    },
+    {
+      "law_code": "INDIAN_MUSEUM_1910",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "INDIAN_NAVAL_ARMAMENT_1923",
+      "chunk_count": 15,
+      "source_page_coverage": 0,
+      "source_page_missing": 15
+    },
+    {
+      "law_code": "INDIAN_NURSING_COUNCIL_1947",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "INDIAN_PARTNERSHIP_1932",
+      "chunk_count": 78,
+      "source_page_coverage": 0,
+      "source_page_missing": 78
+    },
+    {
+      "law_code": "INDIAN_PORTS_2025",
+      "chunk_count": 95,
+      "source_page_coverage": 0,
+      "source_page_missing": 95
+    },
+    {
+      "law_code": "INDIAN_RED_CROSS_SOCIETY_1920",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "INDIAN_RESERVE_FORCES_1888",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "INDIAN_SOLDIERS_LITIGATION_192",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "INDIAN_STAMP_1899",
+      "chunk_count": 172,
+      "source_page_coverage": 0,
+      "source_page_missing": 172
+    },
+    {
+      "law_code": "INDIAN_STATISTICAL_INSTITUTE_1",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "INDIAN_SUCCESSION_1925",
+      "chunk_count": 413,
+      "source_page_coverage": 0,
+      "source_page_missing": 413
+    },
+    {
+      "law_code": "INDIAN_TELEGRAPH_1885",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "INDIAN_TOLLS_1851",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "INDIAN_TOLLS_1864",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "INDIAN_TOLLS_ARMY_AND_1901",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "INDIAN_TREASURE_TROVE_1878",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "INDIAN_TRUSTS_1882",
+      "chunk_count": 101,
+      "source_page_coverage": 0,
+      "source_page_missing": 101
+    },
+    {
+      "law_code": "INDIAN_VETERINARY_COUNCIL_1984",
+      "chunk_count": 74,
+      "source_page_coverage": 0,
+      "source_page_missing": 74
+    },
+    {
+      "law_code": "INDIAN_WIRELESS_TELEGRAPHY_193",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "INDIA_INTERNATIONAL_ARBITRATIO",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "INDIRA_GANDHI_NATIONAL_OPEN_19",
+      "chunk_count": 47,
+      "source_page_coverage": 0,
+      "source_page_missing": 47
+    },
+    {
+      "law_code": "INDIRA_GANDHI_NATIONAL_TRIBAL_",
+      "chunk_count": 61,
+      "source_page_coverage": 0,
+      "source_page_missing": 61
+    },
+    {
+      "law_code": "INDO_TIBETAN_BORDER_POLICE_199",
+      "chunk_count": 168,
+      "source_page_coverage": 0,
+      "source_page_missing": 168
+    },
+    {
+      "law_code": "INDUSTRIAL_DEVELOPMENT_BANK_TR",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "INDUSTRIAL_DISPUTES_BANKING_AN",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "INDUSTRIAL_FINANCE_CORPORATION",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "INDUSTRIAL_RECONSTRUCTION_BANK",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "INDUSTRIAL_RELATIONS_CODE_2020",
+      "chunk_count": 157,
+      "source_page_coverage": 0,
+      "source_page_missing": 157
+    },
+    {
+      "law_code": "INDUSTRIES_DEVELOPMENT_AND_REG",
+      "chunk_count": 96,
+      "source_page_coverage": 0,
+      "source_page_missing": 96
+    },
+    {
+      "law_code": "INFANT_MILK_SUBSTITUTES_FEEDIN",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "INFLAMMABLE_SUBSTANCES_1952",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "INLAND_VESSELS_2021",
+      "chunk_count": 142,
+      "source_page_coverage": 0,
+      "source_page_missing": 142
+    },
+    {
+      "law_code": "INLAND_WATERWAYS_AUTHORITY_OF_",
+      "chunk_count": 49,
+      "source_page_coverage": 0,
+      "source_page_missing": 49
+    },
+    {
+      "law_code": "INSECTICIDES_1968",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    },
+    {
+      "law_code": "INSOLVENCY_AND_BANKRUPTCY_CODE",
+      "chunk_count": 376,
+      "source_page_coverage": 0,
+      "source_page_missing": 376
+    },
+    {
+      "law_code": "INSTITUTES_OF_TECHNOLOGY_1961",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "INSTITUTE_OF_TEACHING_AND_2020",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "INSURANCE_1938",
+      "chunk_count": 347,
+      "source_page_coverage": 0,
+      "source_page_missing": 347
+    },
+    {
+      "law_code": "INSURANCE_REGULATORY_AND_DEVEL",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "INTEGRATED_GOODS_AND_SERVICES_",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "INTELLIGENCE_ORGANISATIONS_RES",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "INTEREST_1978",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "INTEREST_TAX_1974",
+      "chunk_count": 50,
+      "source_page_coverage": 0,
+      "source_page_missing": 50
+    },
+    {
+      "law_code": "INTERNATIONAL_DEVELOPMENT_ASSO",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "INTERNATIONAL_FINANCE_CORPORAT",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "INTERNATIONAL_FINANCIAL_SERVIC",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "INTERNATIONAL_MONETARY_FUND_AN",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "INTER_SERVICES_ORGANISATIONS_C",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "INTER_STATE_CORPORATIONS_1957",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "INTER_STATE_RIVER_WATER_1956",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "IT_ACT",
+      "chunk_count": 141,
+      "source_page_coverage": 0,
+      "source_page_missing": 141
+    },
+    {
+      "law_code": "JALLIANWALA_BAGH_NATIONAL_MEMO",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "JAMIA_MILLIA_ISLAMIA_1988",
+      "chunk_count": 47,
+      "source_page_coverage": 0,
+      "source_page_missing": 47
+    },
+    {
+      "law_code": "JAMMU_AND_KASHMIR_EXTENSION_19",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "JAMMU_AND_KASHMIR_OFFICIAL_202",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "JAMMU_AND_KASHMIR_REORGANISATI",
+      "chunk_count": 114,
+      "source_page_coverage": 0,
+      "source_page_missing": 114
+    },
+    {
+      "law_code": "JAMMU_AND_KASHMIR_REPRESENTATI",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "JAWAHARLAL_INSTITUTE_OF_POST_2",
+      "chunk_count": 35,
+      "source_page_coverage": 0,
+      "source_page_missing": 35
+    },
+    {
+      "law_code": "JAWAHARLAL_NEHRU_UNIVERSITY_19",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "JJ_ACT",
+      "chunk_count": 150,
+      "source_page_coverage": 0,
+      "source_page_missing": 150
+    },
+    {
+      "law_code": "JUDGES_INQUIRY_1968",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "JUDGES_PROTECTION_1985",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "JUTE_COMPANIES_NATIONALISATION",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "JUTE_PACKAGING_MATERIALS_COMPU",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "KALAKSHETRA_FOUNDATION_1993",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "KAZIS_1880",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "KERALA_ALTERATION_OF_NAME_2026",
+      "chunk_count": 1,
+      "source_page_coverage": 0,
+      "source_page_missing": 1
+    },
+    {
+      "law_code": "KHADDAR_PROTECTION_OF_NAME_195",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "KHADI_AND_VILLAGE_INDUSTRIES_1",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "KHUDA_BAKHSH_ORIENTAL_PUBLIC_1",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "KING_OF_OUDH_S_1887",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "KING_OF_OUDH_S_1888",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "KING_OF_OUDH_S_1917",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "LABOUR_LAWS_SIMPLIFICATION_OF",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "LADY_HARDINGE_MEDICAL_COLLEGE_",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "LALIT_KALA_AKADAMI_TAKING_1997",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "LAND_ACQUISITION_AMENDMENT_AND",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "LAND_IMPROVEMENT_LOANS_1883",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "LAND_PORTS_AUTHORITY_OF_2010",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "LAWS_LOCAL_EXTENT_1874",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "LEADERS_AND_CHIEF_WHIPS_1998",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "LEGAL_METROLOGY_2009",
+      "chunk_count": 66,
+      "source_page_coverage": 0,
+      "source_page_missing": 66
+    },
+    {
+      "law_code": "LEGAL_PRACTITIONERS_1879",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "LEGAL_REPRESENTATIVES_SUITS_18",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "LEGAL_SERVICES_AUTHORITIES_198",
+      "chunk_count": 50,
+      "source_page_coverage": 0,
+      "source_page_missing": 50
+    },
+    {
+      "law_code": "LEGAL_TENDER_INSCRIBED_NOTES_1",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "LEGISLATIVE_ASSEMBLY_OF_NAGALA",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "LIFE_INSURANCE_CORPORATION_195",
+      "chunk_count": 128,
+      "source_page_coverage": 0,
+      "source_page_missing": 128
+    },
+    {
+      "law_code": "LIFE_INSURANCE_CORPORATION_MOD",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "LIMITATION_1963",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "LIMITED_LIABILITY_PARTNERSHIP_",
+      "chunk_count": 112,
+      "source_page_coverage": 0,
+      "source_page_missing": 112
+    },
+    {
+      "law_code": "LIVE_STOCK_IMPORTATION_1898",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "LOCAL_AUTHORITIES_LOANS_1914",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "LOKPAL_AND_LOKAYUKTAS_2013",
+      "chunk_count": 76,
+      "source_page_coverage": 0,
+      "source_page_missing": 76
+    },
+    {
+      "law_code": "LOK_SAHAYAK_SENA_1956",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "LOTTERIES_REGULATION_1998",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "LUSHAI_HILLS_DISTRICT_CHANGE_1",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "MADHYA_PRADESH_REORGANISATION_",
+      "chunk_count": 97,
+      "source_page_coverage": 0,
+      "source_page_missing": 97
+    },
+    {
+      "law_code": "MADRAS_BENGAL_AND_BOMBAY_1925",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "MADRAS_BOARD_OF_REVENUE_1849",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "MADRAS_CITY_CIVIL_COURT_1892",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "MADRAS_CITY_LAND_REVENUE_1851",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "MADRAS_CIVIL_COURTS_1873",
+      "chunk_count": 31,
+      "source_page_coverage": 0,
+      "source_page_missing": 31
+    },
+    {
+      "law_code": "MADRAS_DISTRICT_POLICE_1859",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "MADRAS_RENT_AND_REVENUE_1839",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "MAHATMA_GANDHI_ANTARRASHTRIYA_",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    },
+    {
+      "law_code": "MAINTENANCE_AND_WELFARE_OF_200",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "MAINTENANCE_ORDERS_ENFORCEMENT",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "MAJORITY_1875",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "MAJOR_PORT_AUTHORITIES_2021",
+      "chunk_count": 90,
+      "source_page_coverage": 0,
+      "source_page_missing": 90
+    },
+    {
+      "law_code": "MANGROL_AND_MANAVADAR_ADMINIST",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "MANIPUR_COURTS_1955",
+      "chunk_count": 46,
+      "source_page_coverage": 0,
+      "source_page_missing": 46
+    },
+    {
+      "law_code": "MANIPUR_HILL_AREAS_DISTRICT_19",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "MANIPUR_LAND_REVENUE_AND_1960",
+      "chunk_count": 185,
+      "source_page_coverage": 0,
+      "source_page_missing": 185
+    },
+    {
+      "law_code": "MANIPUR_MUNICIPALITIES_1994",
+      "chunk_count": 251,
+      "source_page_coverage": 0,
+      "source_page_missing": 251
+    },
+    {
+      "law_code": "MANIPUR_PANCHAYATI_RAJ_1994",
+      "chunk_count": 133,
+      "source_page_coverage": 0,
+      "source_page_missing": 133
+    },
+    {
+      "law_code": "MANIPUR_SALES_OF_MOTOR_1962",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "MANIPUR_UNIVERSITY_2005",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "MANIPUR_VILLAGE_AUTHORITIES_IN",
+      "chunk_count": 60,
+      "source_page_coverage": 0,
+      "source_page_missing": 60
+    },
+    {
+      "law_code": "MANOEUVRES_FIELD_FIRING_AND_19",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "MARINE_AIDS_TO_NAVIGATION_2021",
+      "chunk_count": 56,
+      "source_page_coverage": 0,
+      "source_page_missing": 56
+    },
+    {
+      "law_code": "MARINE_INSURANCE_1963",
+      "chunk_count": 93,
+      "source_page_coverage": 0,
+      "source_page_missing": 93
+    },
+    {
+      "law_code": "MARINE_PRODUCTS_EXPORT_DEVELOP",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "MARITIME_ANTI_PIRACY_2022",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "MARITIME_ZONES_OF_INDIA_1981",
+      "chunk_count": 30,
+      "source_page_coverage": 0,
+      "source_page_missing": 30
+    },
+    {
+      "law_code": "MARKING_OF_HEAVY_PACKAGES_1951",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "MARRIED_WOMEN_S_PROPERTY_1874",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "MAULANA_AZAD_NATIONAL_URDU_199",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "MEDIATION_2023",
+      "chunk_count": 70,
+      "source_page_coverage": 0,
+      "source_page_missing": 70
+    },
+    {
+      "law_code": "MEDICAL_TERMINATION_OF_PREGNAN",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "MENTAL_HEALTHCARE_2017",
+      "chunk_count": 165,
+      "source_page_coverage": 0,
+      "source_page_missing": 165
+    },
+    {
+      "law_code": "MERCHANT_SHIPPING_2025",
+      "chunk_count": 390,
+      "source_page_coverage": 0,
+      "source_page_missing": 390
+    },
+    {
+      "law_code": "METRO_RAILWAYS_CONSTRUCTION_OF",
+      "chunk_count": 59,
+      "source_page_coverage": 0,
+      "source_page_missing": 59
+    },
+    {
+      "law_code": "METRO_RAILWAYS_OPERATION_AND_2",
+      "chunk_count": 108,
+      "source_page_coverage": 0,
+      "source_page_missing": 108
+    },
+    {
+      "law_code": "MICRO_SMALL_AND_MEDIUM_2006",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "MINES_AND_MINERALS_DEVELOPMENT",
+      "chunk_count": 110,
+      "source_page_coverage": 0,
+      "source_page_missing": 110
+    },
+    {
+      "law_code": "MIZORAM_UNIVERSITY_2000",
+      "chunk_count": 56,
+      "source_page_coverage": 0,
+      "source_page_missing": 56
+    },
+    {
+      "law_code": "MULTIMODAL_TRANSPORTATION_OF_G",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "MULTI_STATE_CO_OPERATIVE_2002",
+      "chunk_count": 182,
+      "source_page_coverage": 0,
+      "source_page_missing": 182
+    },
+    {
+      "law_code": "MURSHIDABAD_1891",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "MURSHIDABAD_ESTATE_ADMINISTRAT",
+      "chunk_count": 30,
+      "source_page_coverage": 0,
+      "source_page_missing": 30
+    },
+    {
+      "law_code": "MUSLIM_PERSONAL_LAW_SHARIAT_19",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "MUSLIM_WOMEN_PROTECTION_OF_198",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "MUSLIM_WOMEN_PROTECTION_OF_201",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "MUSSALMAN_WAKF_REPEAL_2025",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "MVA",
+      "chunk_count": 373,
+      "source_page_coverage": 0,
+      "source_page_missing": 373
+    },
+    {
+      "law_code": "NAGALAND_UNIVERSITY_1989",
+      "chunk_count": 56,
+      "source_page_coverage": 0,
+      "source_page_missing": 56
+    },
+    {
+      "law_code": "NAGA_HILLS_TUENSANG_AREA_1957",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "NALANDA_UNIVERSITY_2010",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "NATIONAL_ANTI_DOPING_2022",
+      "chunk_count": 63,
+      "source_page_coverage": 0,
+      "source_page_missing": 63
+    },
+    {
+      "law_code": "NATIONAL_BANK_FOR_AGRICULTURE_",
+      "chunk_count": 91,
+      "source_page_coverage": 0,
+      "source_page_missing": 91
+    },
+    {
+      "law_code": "NATIONAL_BANK_FOR_FINANCING_20",
+      "chunk_count": 62,
+      "source_page_coverage": 0,
+      "source_page_missing": 62
+    },
+    {
+      "law_code": "NATIONAL_CADET_CORPS_1948",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "NATIONAL_CAPITAL_REGION_PLANNI",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "NATIONAL_CAPITAL_TERRITORY_OF_",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "NATIONAL_COMMISSION_FOR_ALLIED",
+      "chunk_count": 91,
+      "source_page_coverage": 0,
+      "source_page_missing": 91
+    },
+    {
+      "law_code": "NATIONAL_COMMISSION_FOR_BACKWA",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "NATIONAL_COMMISSION_FOR_HOMOEO",
+      "chunk_count": 78,
+      "source_page_coverage": 0,
+      "source_page_missing": 78
+    },
+    {
+      "law_code": "NATIONAL_COMMISSION_FOR_INDIAN",
+      "chunk_count": 80,
+      "source_page_coverage": 0,
+      "source_page_missing": 80
+    },
+    {
+      "law_code": "NATIONAL_COMMISSION_FOR_MINORI",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    },
+    {
+      "law_code": "NATIONAL_COMMISSION_FOR_SAFAI_",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "NATIONAL_COMMISSION_FOR_WOMEN_",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "NATIONAL_COMPANY_LIMITED_ACQUI",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "NATIONAL_COUNCIL_FOR_TEACHER_1",
+      "chunk_count": 45,
+      "source_page_coverage": 0,
+      "source_page_missing": 45
+    },
+    {
+      "law_code": "NATIONAL_CO_OPERATIVE_DEVELOPM",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "NATIONAL_DAIRY_DEVELOPMENT_BOA",
+      "chunk_count": 58,
+      "source_page_coverage": 0,
+      "source_page_missing": 58
+    },
+    {
+      "law_code": "NATIONAL_DENTAL_COMMISSION_202",
+      "chunk_count": 84,
+      "source_page_coverage": 0,
+      "source_page_missing": 84
+    },
+    {
+      "law_code": "NATIONAL_FOOD_SECURITY_2013",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    },
+    {
+      "law_code": "NATIONAL_FORENSIC_SCIENCES_UNI",
+      "chunk_count": 67,
+      "source_page_coverage": 0,
+      "source_page_missing": 67
+    },
+    {
+      "law_code": "NATIONAL_GREEN_TRIBUNAL_2010",
+      "chunk_count": 46,
+      "source_page_coverage": 0,
+      "source_page_missing": 46
+    },
+    {
+      "law_code": "NATIONAL_HIGHWAYS_1956",
+      "chunk_count": 24,
+      "source_page_coverage": 0,
+      "source_page_missing": 24
+    },
+    {
+      "law_code": "NATIONAL_HIGHWAYS_AUTHORITY_OF",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "NATIONAL_HOUSING_BANK_1987",
+      "chunk_count": 125,
+      "source_page_coverage": 0,
+      "source_page_missing": 125
+    },
+    {
+      "law_code": "NATIONAL_INSTITUTES_OF_DESIGN_",
+      "chunk_count": 48,
+      "source_page_coverage": 0,
+      "source_page_missing": 48
+    },
+    {
+      "law_code": "NATIONAL_INSTITUTES_OF_FOOD_20",
+      "chunk_count": 46,
+      "source_page_coverage": 0,
+      "source_page_missing": 46
+    },
+    {
+      "law_code": "NATIONAL_INSTITUTES_OF_PHARMAC",
+      "chunk_count": 47,
+      "source_page_coverage": 0,
+      "source_page_missing": 47
+    },
+    {
+      "law_code": "NATIONAL_INSTITUTES_OF_TECHNOL",
+      "chunk_count": 47,
+      "source_page_coverage": 0,
+      "source_page_missing": 47
+    },
+    {
+      "law_code": "NATIONAL_INSTITUTE_OF_FASHION_",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "NATIONAL_INSTITUTE_OF_MENTAL_2",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "NATIONAL_INVESTIGATION_AGENCY_",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "NATIONAL_JUDICIAL_APPOINTMENTS",
+      "chunk_count": 15,
+      "source_page_coverage": 0,
+      "source_page_missing": 15
+    },
+    {
+      "law_code": "NATIONAL_JUTE_BOARD_2008",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "NATIONAL_MEDICAL_COMMISSION_20",
+      "chunk_count": 80,
+      "source_page_coverage": 0,
+      "source_page_missing": 80
+    },
+    {
+      "law_code": "NATIONAL_NURSING_AND_MIDWIFERY",
+      "chunk_count": 86,
+      "source_page_coverage": 0,
+      "source_page_missing": 86
+    },
+    {
+      "law_code": "NATIONAL_RURAL_EMPLOYMENT_GUAR",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "NATIONAL_SECURITY_1980",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "NATIONAL_SECURITY_GUARD_1986",
+      "chunk_count": 147,
+      "source_page_coverage": 0,
+      "source_page_missing": 147
+    },
+    {
+      "law_code": "NATIONAL_SERVICE_1972",
+      "chunk_count": 50,
+      "source_page_coverage": 0,
+      "source_page_missing": 50
+    },
+    {
+      "law_code": "NATIONAL_SPORTS_GOVERNANCE_202",
+      "chunk_count": 48,
+      "source_page_coverage": 0,
+      "source_page_missing": 48
+    },
+    {
+      "law_code": "NATIONAL_SPORTS_UNIVERSITY_201",
+      "chunk_count": 56,
+      "source_page_coverage": 0,
+      "source_page_missing": 56
+    },
+    {
+      "law_code": "NATIONAL_TAX_TRIBUNAL_2005",
+      "chunk_count": 32,
+      "source_page_coverage": 0,
+      "source_page_missing": 32
+    },
+    {
+      "law_code": "NATIONAL_TRUST_FOR_WELFARE",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "NATIONAL_WATERWAYS_2016",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "NAVAL_AND_AIRCRAFT_PRIZE_1971",
+      "chunk_count": 24,
+      "source_page_coverage": 0,
+      "source_page_missing": 24
+    },
+    {
+      "law_code": "NAVY_1957",
+      "chunk_count": 219,
+      "source_page_coverage": 0,
+      "source_page_missing": 219
+    },
+    {
+      "law_code": "NDPS",
+      "chunk_count": 158,
+      "source_page_coverage": 0,
+      "source_page_missing": 158
+    },
+    {
+      "law_code": "NEW_DELHI_MUNICIPAL_COUNCIL_19",
+      "chunk_count": 476,
+      "source_page_coverage": 0,
+      "source_page_missing": 476
+    },
+    {
+      "law_code": "NIA",
+      "chunk_count": 155,
+      "source_page_coverage": 0,
+      "source_page_missing": 155
+    },
+    {
+      "law_code": "NORTHERN_INDIAN_FERRIES_1878",
+      "chunk_count": 38,
+      "source_page_coverage": 0,
+      "source_page_missing": 38
+    },
+    {
+      "law_code": "NORTHERN_INDIA_CANAL_AND_1873",
+      "chunk_count": 89,
+      "source_page_coverage": 0,
+      "source_page_missing": 89
+    },
+    {
+      "law_code": "NORTH_EASTERN_AREAS_REORGANISA",
+      "chunk_count": 118,
+      "source_page_coverage": 0,
+      "source_page_missing": 118
+    },
+    {
+      "law_code": "NORTH_EASTERN_COUNCIL_1971",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "NORTH_EASTERN_HILL_UNIVERSITY_",
+      "chunk_count": 49,
+      "source_page_coverage": 0,
+      "source_page_missing": 49
+    },
+    {
+      "law_code": "NORTH_WESTERN_PROVINCES_AND_18",
+      "chunk_count": 63,
+      "source_page_coverage": 0,
+      "source_page_missing": 63
+    },
+    {
+      "law_code": "NOTARIES_1952",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "OATHS_1969",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "OCCUPATIONAL_SAFETY_HEALTH_AND",
+      "chunk_count": 225,
+      "source_page_coverage": 0,
+      "source_page_missing": 225
+    },
+    {
+      "law_code": "OFFICIAL_LANGUAGES_1963",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "OFFICIAL_SECRETS_1923",
+      "chunk_count": 23,
+      "source_page_coverage": 0,
+      "source_page_missing": 23
+    },
+    {
+      "law_code": "OFFICIAL_TRUSTEES_1913",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "OFFSHORE_AREAS_MINERAL_DEVELOP",
+      "chunk_count": 64,
+      "source_page_coverage": 0,
+      "source_page_missing": 64
+    },
+    {
+      "law_code": "OILFIELDS_REGULATION_AND_DEVEL",
+      "chunk_count": 24,
+      "source_page_coverage": 0,
+      "source_page_missing": 24
+    },
+    {
+      "law_code": "OIL_AND_NATURAL_GAS_1993",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "OIL_INDUSTRY_DEVELOPMENT_1974",
+      "chunk_count": 41,
+      "source_page_coverage": 0,
+      "source_page_missing": 41
+    },
+    {
+      "law_code": "ORISSA_ALTERATION_OF_NAME_2011",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "ORISSA_WEIGHTS_AND_MEASURES_19",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "ORPHANAGES_AND_OTHER_CHARITABL",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "OUDH_ESTATES_1869",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "OUDH_LAWS_1876",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "OUDH_TALUQDAR_S_RELIEF_1870",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "PANJAB_DISTRICT_BOARDS_1883",
+      "chunk_count": 83,
+      "source_page_coverage": 0,
+      "source_page_missing": 83
+    },
+    {
+      "law_code": "PAREL_INVESTMENTS_AND_TRADING",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "PARLIAMENTARY_PROCEEDINGS_PROT",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "PARLIAMENT_PREVENTION_OF_DISQU",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "PARSI_MARRIAGE_AND_DIVORCE_193",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "PARTITION_1893",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "PARTITION_OF_REVENUE_PAYING_18",
+      "chunk_count": 59,
+      "source_page_coverage": 0,
+      "source_page_missing": 59
+    },
+    {
+      "law_code": "PASSPORTS_1967",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "PATENTS_1970",
+      "chunk_count": 218,
+      "source_page_coverage": 0,
+      "source_page_missing": 218
+    },
+    {
+      "law_code": "PAYMENT_AND_SETTLEMENT_SYSTEMS",
+      "chunk_count": 55,
+      "source_page_coverage": 0,
+      "source_page_missing": 55
+    },
+    {
+      "law_code": "PCA",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    },
+    {
+      "law_code": "PENSIONS_1871",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "PENSION_FUND_REGULATORY_AND_20",
+      "chunk_count": 72,
+      "source_page_coverage": 0,
+      "source_page_missing": 72
+    },
+    {
+      "law_code": "PETROLEUM_1934",
+      "chunk_count": 35,
+      "source_page_coverage": 0,
+      "source_page_missing": 35
+    },
+    {
+      "law_code": "PETROLEUM_AND_MINERALS_PIPELIN",
+      "chunk_count": 26,
+      "source_page_coverage": 0,
+      "source_page_missing": 26
+    },
+    {
+      "law_code": "PETROLEUM_AND_NATURAL_GAS_2006",
+      "chunk_count": 76,
+      "source_page_coverage": 0,
+      "source_page_missing": 76
+    },
+    {
+      "law_code": "PHARMACY_1948",
+      "chunk_count": 67,
+      "source_page_coverage": 0,
+      "source_page_missing": 67
+    },
+    {
+      "law_code": "PLACES_OF_WORSHIP_SPECIAL_1991",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "PMLA",
+      "chunk_count": 115,
+      "source_page_coverage": 0,
+      "source_page_missing": 115
+    },
+    {
+      "law_code": "POCSO",
+      "chunk_count": 55,
+      "source_page_coverage": 0,
+      "source_page_missing": 55
+    },
+    {
+      "law_code": "POISONS_1919",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "POLICE_1861",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "POLICE_1949",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "POLICE_AGRA_1854",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "POLICE_FORCES_RESTRICTION_OF_1",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "PONDICHERRY_ADMINISTRATION_196",
+      "chunk_count": 20,
+      "source_page_coverage": 0,
+      "source_page_missing": 20
+    },
+    {
+      "law_code": "PONDICHERRY_ALTERATION_OF_NAME",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "PONDICHERRY_EXTENSION_OF_LAWS_",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "PONDICHERRY_UNIVERSITY_1985",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "POST_GRADUATE_INSTITUTE_OF_196",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "POST_OFFICE_2023",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "POST_OFFICE_CASH_CERTIFICATES_",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "POWERS_OF_ATTORNEY_1882",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "PRASAR_BHARATI_BROADCASTING_CO",
+      "chunk_count": 46,
+      "source_page_coverage": 0,
+      "source_page_missing": 46
+    },
+    {
+      "law_code": "PREFERENCE_SHARES_REGULATION_O",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "PRESIDENCY_SMALL_CAUSE_COURTS_",
+      "chunk_count": 102,
+      "source_page_coverage": 0,
+      "source_page_missing": 102
+    },
+    {
+      "law_code": "PRESIDENCY_TOWNS_INSOLVENCY_19",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "PRESIDENTIAL_AND_VICE_PRESIDEN",
+      "chunk_count": 35,
+      "source_page_coverage": 0,
+      "source_page_missing": 35
+    },
+    {
+      "law_code": "PRESIDENT_DISCHARGE_OF_FUNCTIO",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "PRESIDENT_S_EMOLUMENTS_AND_195",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "PRESS_AND_REGISTRATION_OF_2023",
+      "chunk_count": 27,
+      "source_page_coverage": 0,
+      "source_page_missing": 27
+    },
+    {
+      "law_code": "PRESS_COUNCIL_1978",
+      "chunk_count": 31,
+      "source_page_coverage": 0,
+      "source_page_missing": 31
+    },
+    {
+      "law_code": "PREVENTION_AND_CONTROL_OF_2009",
+      "chunk_count": 53,
+      "source_page_coverage": 0,
+      "source_page_missing": 53
+    },
+    {
+      "law_code": "PREVENTION_OF_BLACKMARKETING_A",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "PREVENTION_OF_CRUELTY_TO_1960",
+      "chunk_count": 60,
+      "source_page_coverage": 0,
+      "source_page_missing": 60
+    },
+    {
+      "law_code": "PREVENTION_OF_DAMAGE_TO_1984",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "PREVENTION_OF_ILLICIT_TRAFFIC_",
+      "chunk_count": 20,
+      "source_page_coverage": 0,
+      "source_page_missing": 20
+    },
+    {
+      "law_code": "PREVENTION_OF_INSULTS_TO_1971",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "PREVENTION_OF_TERRORISM_REPEAL",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "PRE_CONCEPTION_AND_PRE_1994",
+      "chunk_count": 50,
+      "source_page_coverage": 0,
+      "source_page_missing": 50
+    },
+    {
+      "law_code": "PRISONERS_1900",
+      "chunk_count": 55,
+      "source_page_coverage": 0,
+      "source_page_missing": 55
+    },
+    {
+      "law_code": "PRISONERS_ATTENDANCE_IN_COURTS",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "PRISONS_1894",
+      "chunk_count": 69,
+      "source_page_coverage": 0,
+      "source_page_missing": 69
+    },
+    {
+      "law_code": "PRIVATE_SECURITY_AGENCIES_REGU",
+      "chunk_count": 26,
+      "source_page_coverage": 0,
+      "source_page_missing": 26
+    },
+    {
+      "law_code": "PRIZE_CHITS_AND_MONEY_1978",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "PRIZE_COMPETITIONS_1955",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "PROBATION_OF_OFFENDERS_1958",
+      "chunk_count": 20,
+      "source_page_coverage": 0,
+      "source_page_missing": 20
+    },
+    {
+      "law_code": "PROHIBITION_OF_BENAMI_PROPERTY",
+      "chunk_count": 90,
+      "source_page_coverage": 0,
+      "source_page_missing": 90
+    },
+    {
+      "law_code": "PROHIBITION_OF_CHILD_MARRIAGE_",
+      "chunk_count": 24,
+      "source_page_coverage": 0,
+      "source_page_missing": 24
+    },
+    {
+      "law_code": "PROHIBITION_OF_ELECTRONIC_CIGA",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "PROHIBITION_OF_EMPLOYMENT_AS_2",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "PROMOTION_AND_REGULATION_OF_20",
+      "chunk_count": 22,
+      "source_page_coverage": 0,
+      "source_page_missing": 22
+    },
+    {
+      "law_code": "PROTECTION_OF_CIVIL_RIGHTS_195",
+      "chunk_count": 27,
+      "source_page_coverage": 0,
+      "source_page_missing": 27
+    },
+    {
+      "law_code": "PROTECTION_OF_HUMAN_RIGHTS_199",
+      "chunk_count": 53,
+      "source_page_coverage": 0,
+      "source_page_missing": 53
+    },
+    {
+      "law_code": "PROTECTION_OF_INTERESTS_IN_202",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "PROTECTION_OF_PLANT_VARIETIES_",
+      "chunk_count": 119,
+      "source_page_coverage": 0,
+      "source_page_missing": 119
+    },
+    {
+      "law_code": "PROVIDENT_FUNDS_1925",
+      "chunk_count": 20,
+      "source_page_coverage": 0,
+      "source_page_missing": 20
+    },
+    {
+      "law_code": "PROVINCIAL_INSOLVENCY_1920",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "PROVINCIAL_SMALL_CAUSE_COURTS_",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "PROVISIONAL_COLLECTION_OF_TAXE",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "PROVISIONS_OF_THE_PANCHAYATS_1",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "PUBLIC_DEBT_1944",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "PUBLIC_EMPLOYMENT_REQUIREMENT_",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "PUBLIC_EXAMINATIONS_PREVENTION",
+      "chunk_count": 26,
+      "source_page_coverage": 0,
+      "source_page_missing": 26
+    },
+    {
+      "law_code": "PUBLIC_FINANCIAL_INSTITUTIONS_",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "PUBLIC_GAMBLING_1867",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "PUBLIC_LIABILITY_INSURANCE_199",
+      "chunk_count": 33,
+      "source_page_coverage": 0,
+      "source_page_missing": 33
+    },
+    {
+      "law_code": "PUBLIC_PREMISES_EVICTION_OF_19",
+      "chunk_count": 41,
+      "source_page_coverage": 0,
+      "source_page_missing": 41
+    },
+    {
+      "law_code": "PUBLIC_RECORDS_1993",
+      "chunk_count": 19,
+      "source_page_coverage": 0,
+      "source_page_missing": 19
+    },
+    {
+      "law_code": "PUBLIC_SECTOR_IRON_AND_1978",
+      "chunk_count": 30,
+      "source_page_coverage": 0,
+      "source_page_missing": 30
+    },
+    {
+      "law_code": "PUNJAB_DISTURBED_AREAS_1983",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "PUNJAB_LAND_REVENUE_1887",
+      "chunk_count": 164,
+      "source_page_coverage": 0,
+      "source_page_missing": 164
+    },
+    {
+      "law_code": "PUNJAB_LAWS_1872",
+      "chunk_count": 65,
+      "source_page_coverage": 0,
+      "source_page_missing": 65
+    },
+    {
+      "law_code": "PUNJAB_MUNICIPAL_CORPORATION_L",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "PUNJAB_REORGANISATION_1966",
+      "chunk_count": 115,
+      "source_page_coverage": 0,
+      "source_page_missing": 115
+    },
+    {
+      "law_code": "PUNJAB_TENANCY_1887",
+      "chunk_count": 120,
+      "source_page_coverage": 0,
+      "source_page_missing": 120
+    },
+    {
+      "law_code": "PWDVA",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "RAILWAYS_1989",
+      "chunk_count": 249,
+      "source_page_coverage": 0,
+      "source_page_missing": 249
+    },
+    {
+      "law_code": "RAILWAYS_EMPLOYMENT_OF_MEMBERS",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "RAILWAY_CLAIMS_TRIBUNAL_1987",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "RAILWAY_PROPERTY_UNLAWFUL_POSS",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "RAILWAY_PROTECTION_FORCE_1957",
+      "chunk_count": 28,
+      "source_page_coverage": 0,
+      "source_page_missing": 28
+    },
+    {
+      "law_code": "RAJASTHAN_AND_MADHYA_PRADESH_1",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "RAJGHAT_SAMADHI_1951",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "RAJIV_GANDHI_INSTITUTE_OF_2007",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "RAJIV_GANDHI_NATIONAL_AVIATION",
+      "chunk_count": 60,
+      "source_page_coverage": 0,
+      "source_page_missing": 60
+    },
+    {
+      "law_code": "RAJIV_GANDHI_NATIONAL_INSTITUT",
+      "chunk_count": 49,
+      "source_page_coverage": 0,
+      "source_page_missing": 49
+    },
+    {
+      "law_code": "RAJIV_GANDHI_UNIVERSITY_2006",
+      "chunk_count": 58,
+      "source_page_coverage": 0,
+      "source_page_missing": 58
+    },
+    {
+      "law_code": "RAMPUR_RAZA_LIBRARY_1975",
+      "chunk_count": 30,
+      "source_page_coverage": 0,
+      "source_page_missing": 30
+    },
+    {
+      "law_code": "RASHTRIYA_RAKSHA_UNIVERSITY_20",
+      "chunk_count": 59,
+      "source_page_coverage": 0,
+      "source_page_missing": 59
+    },
+    {
+      "law_code": "READJUSTMENT_OF_REPRESENTATION",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "REAL_ESTATE_REGULATION_AND_201",
+      "chunk_count": 118,
+      "source_page_coverage": 0,
+      "source_page_missing": 118
+    },
+    {
+      "law_code": "RECIPROCITY_1943",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "RECOVERY_OF_DEBTS_AND_1993",
+      "chunk_count": 70,
+      "source_page_coverage": 0,
+      "source_page_missing": 70
+    },
+    {
+      "law_code": "RECYCLING_OF_SHIPS_2019",
+      "chunk_count": 55,
+      "source_page_coverage": 0,
+      "source_page_missing": 55
+    },
+    {
+      "law_code": "REGIONAL_CENTRE_FOR_BIOTECHNOL",
+      "chunk_count": 53,
+      "source_page_coverage": 0,
+      "source_page_missing": 53
+    },
+    {
+      "law_code": "REGIONAL_RURAL_BANKS_1976",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "REGISTRATION_1908",
+      "chunk_count": 144,
+      "source_page_coverage": 0,
+      "source_page_missing": 144
+    },
+    {
+      "law_code": "REGISTRATION_OF_BIRTHS_AND_196",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "REHABILITATION_COUNCIL_OF_INDI",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "REHABILITATION_FINANCE_ADMINIS",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "RELIGIOUS_ENDOWMENTS_1863",
+      "chunk_count": 24,
+      "source_page_coverage": 0,
+      "source_page_missing": 24
+    },
+    {
+      "law_code": "RELIGIOUS_INSTITUTIONS_PREVENT",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "RELIGIOUS_SOCIETIES_1880",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "REMITTANCES_OF_FOREIGN_EXCHANG",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "RENT_RECOVERY_1853",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "REPATRIATION_OF_PRISONERS_2003",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "REPEALING_AND_AMENDING_2015",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "REPEALING_AND_AMENDING_2016",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "REPEALING_AND_AMENDING_2017",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "REPEALING_AND_AMENDING_2019",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "REPEALING_AND_AMENDING_2023",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "REPEALING_AND_AMENDING_2025",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "REPEALING_AND_AMENDING_ACT_201",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "REPEALING_AND_AMENDING_SECOND_",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "REPRESENTATION_OF_THE_PEOPLE_1",
+      "chunk_count": 312,
+      "source_page_coverage": 0,
+      "source_page_missing": 312
+    },
+    {
+      "law_code": "REQUISITIONING_AND_ACQUISITION",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "RESERVE_AND_AUXILIARY_AIR_1952",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "RESERVE_BANK_OF_INDIA_1934",
+      "chunk_count": 209,
+      "source_page_coverage": 0,
+      "source_page_missing": 209
+    },
+    {
+      "law_code": "RESERVE_BANK_TRANSFER_TO_1948",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "REVENUE_RECOVERY_1890",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "RICHARDSON_AND_CRUDDAS_LIMITED",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "RIGHTS_OF_PERSONS_WITH_2016",
+      "chunk_count": 116,
+      "source_page_coverage": 0,
+      "source_page_missing": 116
+    },
+    {
+      "law_code": "RIGHT_OF_CHILDREN_TO_2009",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "RIGHT_TO_FAIR_COMPENSATION_201",
+      "chunk_count": 148,
+      "source_page_coverage": 0,
+      "source_page_missing": 148
+    },
+    {
+      "law_code": "RIVER_BOARDS_1956",
+      "chunk_count": 30,
+      "source_page_coverage": 0,
+      "source_page_missing": 30
+    },
+    {
+      "law_code": "ROAD_TRANSPORT_CORPORATIONS_19",
+      "chunk_count": 67,
+      "source_page_coverage": 0,
+      "source_page_missing": 67
+    },
+    {
+      "law_code": "RTI",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "RUBBER_1947",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "SAARC_CONVENTION_SUPPRESSION_O",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "SALARIES_AND_ALLOWANCES_OF_195",
+      "chunk_count": 27,
+      "source_page_coverage": 0,
+      "source_page_missing": 27
+    },
+    {
+      "law_code": "SALARY_ALLOWANCES_AND_PENSION_",
+      "chunk_count": 40,
+      "source_page_coverage": 0,
+      "source_page_missing": 40
+    },
+    {
+      "law_code": "SALARY_AND_ALLOWANCES_OF_1977",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "SALAR_JUNG_MUSEUM_1961",
+      "chunk_count": 29,
+      "source_page_coverage": 0,
+      "source_page_missing": 29
+    },
+    {
+      "law_code": "SALE_OF_GOODS_1930",
+      "chunk_count": 68,
+      "source_page_coverage": 0,
+      "source_page_missing": 68
+    },
+    {
+      "law_code": "SARAIS_1867",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "SASHASTRA_SEEMA_BAL_2007",
+      "chunk_count": 166,
+      "source_page_coverage": 0,
+      "source_page_missing": 166
+    },
+    {
+      "law_code": "SCHEDULED_AREAS_ASSIMILATION_O",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "SCHEDULED_CASTES_AND_THE_1989",
+      "chunk_count": 39,
+      "source_page_coverage": 0,
+      "source_page_missing": 39
+    },
+    {
+      "law_code": "SCHEDULED_SECURITIES_HYDERABAD",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "SCHEDULED_TRIBES_AND_OTHER_200",
+      "chunk_count": 22,
+      "source_page_coverage": 0,
+      "source_page_missing": 22
+    },
+    {
+      "law_code": "SCHOOL_OF_PLANNING_AND_2014",
+      "chunk_count": 46,
+      "source_page_coverage": 0,
+      "source_page_missing": 46
+    },
+    {
+      "law_code": "SEAMEN_S_PROVIDENT_FUND_1966",
+      "chunk_count": 27,
+      "source_page_coverage": 0,
+      "source_page_missing": 27
+    },
+    {
+      "law_code": "SEAWARD_ARTILLERY_PRACTICE_194",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "SECURITIES_AND_EXCHANGE_BOARD_",
+      "chunk_count": 121,
+      "source_page_coverage": 0,
+      "source_page_missing": 121
+    },
+    {
+      "law_code": "SECURITIES_CONTRACTS_REGULATIO",
+      "chunk_count": 109,
+      "source_page_coverage": 0,
+      "source_page_missing": 109
+    },
+    {
+      "law_code": "SECURITISATION_AND_RECONSTRUCT",
+      "chunk_count": 101,
+      "source_page_coverage": 0,
+      "source_page_missing": 101
+    },
+    {
+      "law_code": "SEEDS_1966",
+      "chunk_count": 34,
+      "source_page_coverage": 0,
+      "source_page_missing": 34
+    },
+    {
+      "law_code": "SEMICONDUCTOR_INTEGRATED_CIRCU",
+      "chunk_count": 106,
+      "source_page_coverage": 0,
+      "source_page_missing": 106
+    },
+    {
+      "law_code": "SEXUAL_HARASSMENT_OF_WOMEN_201",
+      "chunk_count": 38,
+      "source_page_coverage": 0,
+      "source_page_missing": 38
+    },
+    {
+      "law_code": "SHILLONG_RIFLE_RANGE_AND_1954",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "SHORE_NUISANCES_BOMBAY_AND_185",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "SICK_INDUSTRIAL_COMPANIES_SPEC",
+      "chunk_count": 10,
+      "source_page_coverage": 0,
+      "source_page_missing": 10
+    },
+    {
+      "law_code": "SICK_TEXTILE_UNDERTAKINGS_NATI",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "SIKH_GURDWARAS_SUPPLEMENTARY_1",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "SIKKIM_UNIVERSITY_2006",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "SIR_DINSHAW_MANOCKJEE_PETIT_18",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "SIR_JAMSETJEE_JEJEEBHOY_BARONE",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "SLUM_AREAS_IMPROVEMENT_AND_195",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    },
+    {
+      "law_code": "SMALL_INDUSTRIES_DEVELOPMENT_B",
+      "chunk_count": 93,
+      "source_page_coverage": 0,
+      "source_page_missing": 93
+    },
+    {
+      "law_code": "SMUGGLERS_AND_FOREIGN_EXCHANGE",
+      "chunk_count": 35,
+      "source_page_coverage": 0,
+      "source_page_missing": 35
+    },
+    {
+      "law_code": "SOCIETIES_REGISTRATION_1860",
+      "chunk_count": 66,
+      "source_page_coverage": 0,
+      "source_page_missing": 66
+    },
+    {
+      "law_code": "SOUTH_ASIAN_UNIVERSITY_2008",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "SPECIAL_COURT_TRIAL_OF_1992",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "SPECIAL_CRIMINAL_COURTS_JURISD",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "SPECIAL_ECONOMIC_ZONES_2005",
+      "chunk_count": 80,
+      "source_page_coverage": 0,
+      "source_page_missing": 80
+    },
+    {
+      "law_code": "SPECIAL_MARRIAGE_1954",
+      "chunk_count": 64,
+      "source_page_coverage": 0,
+      "source_page_missing": 64
+    },
+    {
+      "law_code": "SPECIAL_PROTECTION_GROUP_1988",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "SPECIFIED_BANK_NOTES_CESSATION",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "SPICES_BOARD_1986",
+      "chunk_count": 49,
+      "source_page_coverage": 0,
+      "source_page_missing": 49
+    },
+    {
+      "law_code": "SPORTS_BROADCASTING_SIGNALS_MA",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "SRA",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "SREE_CHITRA_TIRUNAL_INSTITUTE_",
+      "chunk_count": 35,
+      "source_page_coverage": 0,
+      "source_page_missing": 35
+    },
+    {
+      "law_code": "STAGE_CARRIAGES_1861",
+      "chunk_count": 24,
+      "source_page_coverage": 0,
+      "source_page_missing": 24
+    },
+    {
+      "law_code": "STATES_REORGANISATION_1956",
+      "chunk_count": 151,
+      "source_page_coverage": 0,
+      "source_page_missing": 151
+    },
+    {
+      "law_code": "STATE_ARMED_POLICE_FORCES_1952",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "STATE_ASSOCIATED_BANKS_MISCELL",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "STATE_BANK_OF_INDIA_1955",
+      "chunk_count": 96,
+      "source_page_coverage": 0,
+      "source_page_missing": 96
+    },
+    {
+      "law_code": "STATE_BANK_OF_SIKKIM_1982",
+      "chunk_count": 22,
+      "source_page_coverage": 0,
+      "source_page_missing": 22
+    },
+    {
+      "law_code": "STATE_EMBLEM_OF_INDIA_2005",
+      "chunk_count": 11,
+      "source_page_coverage": 0,
+      "source_page_missing": 11
+    },
+    {
+      "law_code": "STATE_FINANCIAL_CORPORATIONS_1",
+      "chunk_count": 105,
+      "source_page_coverage": 0,
+      "source_page_missing": 105
+    },
+    {
+      "law_code": "STATE_OF_ARUNACHAL_PRADESH_198",
+      "chunk_count": 53,
+      "source_page_coverage": 0,
+      "source_page_missing": 53
+    },
+    {
+      "law_code": "STATE_OF_HIMACHAL_PRADESH_1970",
+      "chunk_count": 62,
+      "source_page_coverage": 0,
+      "source_page_missing": 62
+    },
+    {
+      "law_code": "STATE_OF_MIZORAM_1986",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "STATE_OF_NAGALAND_1962",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "STREET_VENDORS_PROTECTION_OF_2",
+      "chunk_count": 42,
+      "source_page_coverage": 0,
+      "source_page_missing": 42
+    },
+    {
+      "law_code": "SUGAR_DEVELOPMENT_FUND_1982",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "SUGAR_EXPORT_PROMOTION_1958",
+      "chunk_count": 14,
+      "source_page_coverage": 0,
+      "source_page_missing": 14
+    },
+    {
+      "law_code": "SUITS_VALUATION_1887",
+      "chunk_count": 13,
+      "source_page_coverage": 0,
+      "source_page_missing": 13
+    },
+    {
+      "law_code": "SUPPRESSION_OF_UNLAWFUL_ACTS_1",
+      "chunk_count": 18,
+      "source_page_coverage": 0,
+      "source_page_missing": 18
+    },
+    {
+      "law_code": "SUPPRESSION_OF_UNLAWFUL_ACTS_2",
+      "chunk_count": 17,
+      "source_page_coverage": 0,
+      "source_page_missing": 17
+    },
+    {
+      "law_code": "SUPREME_COURT_ENLARGEMENT_OF_1",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "SUPREME_COURT_JUDGES_SALARIES_",
+      "chunk_count": 38,
+      "source_page_coverage": 0,
+      "source_page_missing": 38
+    },
+    {
+      "law_code": "SUPREME_COURT_NUMBER_OF_1956",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "SURROGACY_REGULATION_2021",
+      "chunk_count": 64,
+      "source_page_coverage": 0,
+      "source_page_missing": 64
+    },
+    {
+      "law_code": "SWADESHI_COTTON_MILLS_COMPANY_",
+      "chunk_count": 37,
+      "source_page_coverage": 0,
+      "source_page_missing": 37
+    },
+    {
+      "law_code": "TAMIL_NADU_LEGISLATIVE_COUNCIL",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "TAXATION_LAWS_CONTINUATION_AND",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "TAXATION_LAWS_EXTENSION_TO_197",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "TEA_1953",
+      "chunk_count": 82,
+      "source_page_coverage": 0,
+      "source_page_missing": 82
+    },
+    {
+      "law_code": "TECHNOLOGY_DEVELOPMENT_BOARD_1",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "TELECOMMUNICATIONS_2023",
+      "chunk_count": 76,
+      "source_page_coverage": 0,
+      "source_page_missing": 76
+    },
+    {
+      "law_code": "TELECOM_REGULATORY_AUTHORITY_O",
+      "chunk_count": 62,
+      "source_page_coverage": 0,
+      "source_page_missing": 62
+    },
+    {
+      "law_code": "TERRITORIAL_ARMY_1948",
+      "chunk_count": 22,
+      "source_page_coverage": 0,
+      "source_page_missing": 22
+    },
+    {
+      "law_code": "TERRITORIAL_WATERS_CONTINENTAL",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "TERRORIST_AFFECTED_AREAS_SPECI",
+      "chunk_count": 27,
+      "source_page_coverage": 0,
+      "source_page_missing": 27
+    },
+    {
+      "law_code": "TEXTILES_COMMITTEE_1963",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "TEXTILE_UNDERTAKINGS_NATIONALI",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "TEZPUR_UNIVERSITY_1993",
+      "chunk_count": 51,
+      "source_page_coverage": 0,
+      "source_page_missing": 51
+    },
+    {
+      "law_code": "TOBACCO_BOARD_1975",
+      "chunk_count": 47,
+      "source_page_coverage": 0,
+      "source_page_missing": 47
+    },
+    {
+      "law_code": "TOBACCO_DUTY_TOWN_OF_1857",
+      "chunk_count": 21,
+      "source_page_coverage": 0,
+      "source_page_missing": 21
+    },
+    {
+      "law_code": "TOKYO_CONVENTION_1975",
+      "chunk_count": 16,
+      "source_page_coverage": 0,
+      "source_page_missing": 16
+    },
+    {
+      "law_code": "TPA",
+      "chunk_count": 173,
+      "source_page_coverage": 0,
+      "source_page_missing": 173
+    },
+    {
+      "law_code": "TRADE_MARKS_1999",
+      "chunk_count": 209,
+      "source_page_coverage": 0,
+      "source_page_missing": 209
+    },
+    {
+      "law_code": "TRANSFER_OF_PRISONERS_1950",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "TRANSGENDER_PERSONS_PROTECTION",
+      "chunk_count": 26,
+      "source_page_coverage": 0,
+      "source_page_missing": 26
+    },
+    {
+      "law_code": "TRANSPLANTATION_OF_HUMAN_ORGAN",
+      "chunk_count": 43,
+      "source_page_coverage": 0,
+      "source_page_missing": 43
+    },
+    {
+      "law_code": "TRIBHUVAN_SAHKARI_UNIVERSITY_2",
+      "chunk_count": 66,
+      "source_page_coverage": 0,
+      "source_page_missing": 66
+    },
+    {
+      "law_code": "TRIBUNALS_REFORMS_2026",
+      "chunk_count": 3,
+      "source_page_coverage": 0,
+      "source_page_missing": 3
+    },
+    {
+      "law_code": "TRIPURA_LAND_REVENUE_AND_1960",
+      "chunk_count": 218,
+      "source_page_coverage": 0,
+      "source_page_missing": 218
+    },
+    {
+      "law_code": "TRIPURA_UNIVERSITY_2006",
+      "chunk_count": 57,
+      "source_page_coverage": 0,
+      "source_page_missing": 57
+    },
+    {
+      "law_code": "TYRE_CORPORATION_OF_INDIA_2007",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "UNIFIED_WAQF_MANAGEMENT_EMPOWE",
+      "chunk_count": 179,
+      "source_page_coverage": 0,
+      "source_page_missing": 179
+    },
+    {
+      "law_code": "UNION_DUTIES_OF_EXCISE_1979",
+      "chunk_count": 7,
+      "source_page_coverage": 0,
+      "source_page_missing": 7
+    },
+    {
+      "law_code": "UNION_TERRITORIES_DIRECT_ELECT",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "UNION_TERRITORIES_LAWS_1950",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "UNION_TERRITORIES_SEPARATION_O",
+      "chunk_count": 9,
+      "source_page_coverage": 0,
+      "source_page_missing": 9
+    },
+    {
+      "law_code": "UNION_TERRITORIES_STAMP_AND_19",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "UNION_TERRITORY_GOODS_AND_2017",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "UNITED_NATIONS_PRIVILEGES_AND_",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "UNITED_NATIONS_SECURITY_COUNCI",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "UNIT_TRUST_OF_INDIA_2002",
+      "chunk_count": 31,
+      "source_page_coverage": 0,
+      "source_page_missing": 31
+    },
+    {
+      "law_code": "UNIVERSITY_GRANTS_COMMISSION_1",
+      "chunk_count": 36,
+      "source_page_coverage": 0,
+      "source_page_missing": 36
+    },
+    {
+      "law_code": "UNIVERSITY_OF_ALLAHABAD_2005",
+      "chunk_count": 55,
+      "source_page_coverage": 0,
+      "source_page_missing": 55
+    },
+    {
+      "law_code": "UNIVERSITY_OF_HYDERABAD_1974",
+      "chunk_count": 47,
+      "source_page_coverage": 0,
+      "source_page_missing": 47
+    },
+    {
+      "law_code": "UNLAWFUL_ACTIVITIES_PREVENTION",
+      "chunk_count": 81,
+      "source_page_coverage": 0,
+      "source_page_missing": 81
+    },
+    {
+      "law_code": "URBAN_LAND_CEILING_AND_1999",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "USURIOUS_LOANS_1918",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "UTTARANCHAL_ALTERATION_OF_NAME",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "UTTAR_PRADESH_REORGANISATION_2",
+      "chunk_count": 107,
+      "source_page_coverage": 0,
+      "source_page_missing": 107
+    },
+    {
+      "law_code": "VAN_SANRAKSHAN_EVAM_SAMVARDHAN",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "VICE_PRESIDENT_S_PENSION_1997",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "VICTORIA_MEMORIAL_1903",
+      "chunk_count": 8,
+      "source_page_coverage": 0,
+      "source_page_missing": 8
+    },
+    {
+      "law_code": "VIKSIT_BHARAT_GUARANTEE_FOR_20",
+      "chunk_count": 44,
+      "source_page_coverage": 0,
+      "source_page_missing": 44
+    },
+    {
+      "law_code": "VISVA_BHARATI_1951",
+      "chunk_count": 64,
+      "source_page_coverage": 0,
+      "source_page_missing": 64
+    },
+    {
+      "law_code": "VOLUNTARY_SURRENDER_OF_SALARIE",
+      "chunk_count": 5,
+      "source_page_coverage": 0,
+      "source_page_missing": 5
+    },
+    {
+      "law_code": "WAREHOUSING_CORPORATIONS_1962",
+      "chunk_count": 54,
+      "source_page_coverage": 0,
+      "source_page_missing": 54
+    },
+    {
+      "law_code": "WAREHOUSING_CORPORATIONS_SUPPL",
+      "chunk_count": 2,
+      "source_page_coverage": 0,
+      "source_page_missing": 2
+    },
+    {
+      "law_code": "WAREHOUSING_DEVELOPMENT_AND_RE",
+      "chunk_count": 64,
+      "source_page_coverage": 0,
+      "source_page_missing": 64
+    },
+    {
+      "law_code": "WASTE_LANDS_CLAIMS_1863",
+      "chunk_count": 25,
+      "source_page_coverage": 0,
+      "source_page_missing": 25
+    },
+    {
+      "law_code": "WATER_PREVENTION_AND_CONTROL_1",
+      "chunk_count": 97,
+      "source_page_coverage": 0,
+      "source_page_missing": 97
+    },
+    {
+      "law_code": "WEALTH_TAX_1957",
+      "chunk_count": 292,
+      "source_page_coverage": 0,
+      "source_page_missing": 292
+    },
+    {
+      "law_code": "WEAPONS_OF_MASS_DESTRUCTION_20",
+      "chunk_count": 30,
+      "source_page_coverage": 0,
+      "source_page_missing": 30
+    },
+    {
+      "law_code": "WEST_GODAVARI_DISTRICT_ASSIMIL",
+      "chunk_count": 4,
+      "source_page_coverage": 0,
+      "source_page_missing": 4
+    },
+    {
+      "law_code": "WHITE_PHOSPHORUS_MATCHES_PROHI",
+      "chunk_count": 6,
+      "source_page_coverage": 0,
+      "source_page_missing": 6
+    },
+    {
+      "law_code": "WILD_LIFE_PROTECTION_1972",
+      "chunk_count": 211,
+      "source_page_coverage": 0,
+      "source_page_missing": 211
+    },
+    {
+      "law_code": "WOMEN_S_AND_CHILDREN_1956",
+      "chunk_count": 12,
+      "source_page_coverage": 0,
+      "source_page_missing": 12
+    },
+    {
+      "law_code": "WORKS_OF_DEFENCE_1903",
+      "chunk_count": 52,
+      "source_page_coverage": 0,
+      "source_page_missing": 52
+    }
+  ],
+  "limitations": [
+    "Original PDF files were not present in the uploaded JSONL and therefore were not generated.",
+    "Legal accuracy, current-in-force status, commencement dates, amendment history and jurisdiction were not independently verified.",
+    "Source page references are absent from many input records.",
+    "Chapter/part metadata is included only where present in the input.",
+    "This package organizes the supplied dataset; it does not certify that it contains every Central Act."
+  ]
+}

@@ -19,13 +19,17 @@ if not DATABASE_URL:
         "Make sure .env contains: DATABASE_URL=mysql+pymysql://root:password@127.0.0.1:3307/legalaid"
     )
 
-engine = create_engine(
-    DATABASE_URL,
-    pool_pre_ping=True,
-    pool_recycle=3600,
-    pool_size=10,
-    max_overflow=20
-)
+engine_options = {
+    "pool_pre_ping": True,
+    "pool_recycle": 3600,
+    "pool_size": 10,
+    "max_overflow": 20,
+}
+if DATABASE_URL.startswith("sqlite"):
+    # FastAPI may use worker threads for synchronous database routes.
+    engine_options["connect_args"] = {"check_same_thread": False}
+
+engine = create_engine(DATABASE_URL, **engine_options)
 
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 Base = declarative_base()

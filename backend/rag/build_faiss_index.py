@@ -8,12 +8,14 @@ import faiss
 # ==========================================
 
 EMBEDDINGS_PATH = os.path.join(
+    "backend",
     "rag",
     "index",
     "legal_embeddings.npy"
 )
 
 INDEX_PATH = os.path.join(
+    "backend",
     "rag",
     "index",
     "legal_faiss.index"
